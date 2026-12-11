@@ -1,0 +1,2470 @@
+ent,mun,names,geo2,method,geo2_label
+01,001,Aguascalientes,484001001,name,"Aguascalientes, El Llano, San Francisco de los Romo"
+01,002,Asientos,484001002,name,Asientos
+01,003,Calvillo,484001003,name,Calvillo
+01,004,Cosío,484001004,name,Cosío
+01,005,Jesús María,484001005,name,Jesús María
+01,006,Pabellón de Arteaga,484001006,name,"Pabellón de Arteaga, Rincón de Romos"
+01,007,Rincón de Romos,484001006,name,"Pabellón de Arteaga, Rincón de Romos"
+01,008,San José de Gracia,484001007,name,San José de Gracia
+01,009,Tepezalá,484001008,name,Tepezalá
+01,010,El Llano,484001001,name,"Aguascalientes, El Llano, San Francisco de los Romo"
+01,011,San Francisco de los Romo,484001001,name,"Aguascalientes, El Llano, San Francisco de los Romo"
+02,001,Ensenada,484002001,name,"Ensenada, San Quintín"
+02,002,Mexicali,484002002,name,Mexicali
+02,003,Tecate,484002004,name,"Tijuana, Playas de Rosarito, Tecate"
+02,004,Tijuana,484002004,name,"Tijuana, Playas de Rosarito, Tecate"
+02,005,Playas de Rosarito,484002004,name,"Tijuana, Playas de Rosarito, Tecate"
+02,006,San Quintín,484002001,name,"Ensenada, San Quintín"
+03,001,Comondú,484003001,name,"Comondú, Mulegé, La Paz, Los Cabos, Loreto"
+03,002,Mulegé,484003001,name,"Comondú, Mulegé, La Paz, Los Cabos, Loreto"
+03,003,La Paz,484003001,name,"Comondú, Mulegé, La Paz, Los Cabos, Loreto"
+03,008,Los Cabos,484003001,name,"Comondú, Mulegé, La Paz, Los Cabos, Loreto"
+03,009,Loreto,484003001,name,"Comondú, Mulegé, La Paz, Los Cabos, Loreto"
+04,001,Calkiní,484004001,name,Calkiní
+04,002,Campeche,484004003,name,"Carmen, Champotón, Hopelchén, Escárcega, Calakmul, Candelaria, Seybaplaya, Campeche"
+04,003,Carmen,484004003,name,"Carmen, Champotón, Hopelchén, Escárcega, Calakmul, Candelaria, Seybaplaya, Campeche"
+04,004,Champotón,484004003,name,"Carmen, Champotón, Hopelchén, Escárcega, Calakmul, Candelaria, Seybaplaya, Campeche"
+04,005,Hecelchakán,484004004,name,Hecelchakán
+04,006,Hopelchén,484004003,name,"Carmen, Champotón, Hopelchén, Escárcega, Calakmul, Candelaria, Seybaplaya, Campeche"
+04,007,Palizada,484004005,name,Palizada
+04,008,Tenabo,484004006,name,Tenabo
+04,009,Escárcega,484004003,name,"Carmen, Champotón, Hopelchén, Escárcega, Calakmul, Candelaria, Seybaplaya, Campeche"
+04,010,Calakmul,484004003,name,"Carmen, Champotón, Hopelchén, Escárcega, Calakmul, Candelaria, Seybaplaya, Campeche"
+04,011,Candelaria,484004003,name,"Carmen, Champotón, Hopelchén, Escárcega, Calakmul, Candelaria, Seybaplaya, Campeche"
+04,012,Seybaplaya,484004003,name,"Carmen, Champotón, Hopelchén, Escárcega, Calakmul, Candelaria, Seybaplaya, Campeche"
+05,001,Abasolo,484005001,name,Abasolo
+05,002,Acuña,484005002,name,Acuña
+05,003,Allende,484005003,name,Allende
+05,004,Arteaga,484005004,name,Arteaga
+05,005,Candela,484005005,name,Candela
+05,006,Castaños,484005006,name,Castaños
+05,007,Cuatro Ciénegas,484005007,name,Cuatro Ciénegas
+05,008,Escobedo,484005008,name,Escobedo
+05,009,Francisco I. Madero,484005009,name,Francisco I. Madero
+05,010,Frontera,484005010,name,Frontera
+05,011,General Cepeda,484005011,name,General Cepeda
+05,012,Guerrero,484005012,name,Guerrero
+05,013,Hidalgo,484005013,name,Hidalgo
+05,014,Jiménez,484005014,name,Jiménez
+05,015,Juárez,484005015,name,Juárez
+05,016,Lamadrid,484005016,name,Lamadrid
+05,017,Matamoros,484005017,name,Matamoros
+05,018,Monclova,484005018,name,Monclova
+05,019,Morelos,484005019,name,Morelos
+05,020,Múzquiz,484005020,name,Múzquiz
+05,021,Nadadores,484005021,name,Nadadores
+05,022,Nava,484005022,name,Nava
+05,023,Ocampo,484005023,name,Ocampo
+05,024,Parras,484005024,name,Parras
+05,025,Piedras Negras,484005025,name,Piedras Negras
+05,026,Progreso,484005026,name,Progreso
+05,027,Ramos Arizpe,484005027,name,Ramos Arizpe
+05,028,Sabinas,484005028,name,Sabinas
+05,029,Sacramento,484005029,name,Sacramento
+05,030,Saltillo,484005030,name,Saltillo
+05,031,San Buenaventura,484005031,name,San Buenaventura
+05,032,San Juan de Sabinas,484005032,name,San Juan de Sabinas
+05,033,San Pedro,484005033,name,San Pedro
+05,034,Sierra Mojada,484005034,name,Sierra Mojada
+05,035,Torreón,484005035,name,Torreón
+05,036,Viesca,484005036,name,Viesca
+05,037,Villa Unión,484005037,name,Villa Unión
+05,038,Zaragoza,484005038,name,Zaragoza
+06,001,Armería,484006001,name,"Armería, Manzanillo"
+06,002,Colima,484006002,name,Colima
+06,003,Comala,484006003,name,Comala
+06,004,Coquimatlán,484006004,name,Coquimatlán
+06,005,Cuauhtémoc,484006005,name,Cuauhtémoc
+06,006,Ixtlahuacán,484006006,name,Ixtlahuacán
+06,007,Manzanillo,484006001,name,"Armería, Manzanillo"
+06,008,Minatitlán,484006007,name,Minatitlán
+06,009,Tecomán,484006008,name,Tecomán
+06,010,Villa de Álvarez,484006009,name,Villa de Álvarez
+07,001,Acacoyagua,484007001,name,Acacoyagua
+07,002,Acala,484007002,name,"Acala, Chiapa de Corzo, Emiliano Zapata"
+07,003,Acapetahua,484007003,name,Acapetahua
+07,004,Altamirano,484007004,name,Altamirano
+07,005,Amatán,484007005,name,Amatán
+07,006,Amatenango de la Frontera,484007006,name,Amatenango de la Frontera
+07,007,Amatenango del Valle,484007007,name,Amatenango del Valle
+07,008,Angel Albino Corzo,484007008,name,"Angel Albino Corzo, Monte Cristo de Guerrero"
+07,009,Arriaga,484007009,name,Arriaga
+07,010,Bejucal de Ocampo,484007010,name,Bejucal de Ocampo
+07,011,Bella Vista,484007011,name,Bella Vista
+07,012,Berriozábal,484007012,name,Berriozábal
+07,013,Bochil,484007013,name,Bochil
+07,014,El Bosque,484007014,name,El Bosque
+07,015,Cacahoatán,484007015,name,Cacahoatán
+07,016,Catazajá,484007016,name,Catazajá
+07,017,Cintalapa,484007017,name,Cintalapa
+07,018,Coapilla,484007018,name,Coapilla
+07,019,Comitán de Domínguez,484007019,name,Comitán de Domínguez
+07,020,La Concordia,484007020,name,La Concordia
+07,021,Copainalá,484007021,name,Copainalá
+07,022,Chalchihuitán,484007022,name,Chalchihuitán
+07,023,Chamula,484007023,name,Chamula
+07,024,Chanal,484007024,name,Chanal
+07,025,Chapultenango,484007025,name,Chapultenango
+07,026,Chenalhó,484007026,name,"Chenalhó, Aldama"
+07,027,Chiapa de Corzo,484007002,name,"Acala, Chiapa de Corzo, Emiliano Zapata"
+07,028,Chiapilla,484007028,name,Chiapilla
+07,029,Chicoasén,484007029,name,Chicoasén
+07,030,Chicomuselo,484007030,name,Chicomuselo
+07,031,Chilón,484007031,name,Chilón
+07,032,Escuintla,484007032,name,Escuintla
+07,033,Francisco León,484007033,name,Francisco León
+07,034,Frontera Comalapa,484007034,name,Frontera Comalapa
+07,035,Frontera Hidalgo,484007035,name,Frontera Hidalgo
+07,036,La Grandeza,484007036,name,La Grandeza
+07,037,Huehuetán,484007037,name,Huehuetán
+07,038,Huixtán,484007038,name,Huixtán
+07,039,Huitiupán,484007039,name,Huitiupán
+07,040,Huixtla,484007040,name,Huixtla
+07,041,La Independencia,484007041,name,La Independencia
+07,042,Ixhuatán,484007042,name,Ixhuatán
+07,043,Ixtacomitán,484007043,name,Ixtacomitán
+07,044,Ixtapa,484007044,name,Ixtapa
+07,045,Ixtapangajoya,484007045,name,Ixtapangajoya
+07,046,Jiquipilas,484007046,name,Jiquipilas
+07,047,Jitotol,484007047,name,Jitotol
+07,048,Juárez,484007048,name,Juárez
+07,049,Larráinzar,484007049,name,"Larráinzar, Santiago el Pinar"
+07,050,La Libertad,484007050,name,La Libertad
+07,051,Mapastepec,484007051,name,Mapastepec
+07,052,Las Margaritas,484007052,name,"Las Margaritas, Maravilla Tenejapa"
+07,053,Mazapa de Madero,484007053,name,Mazapa de Madero
+07,054,Mazatán,484007054,name,Mazatán
+07,055,Metapa,484007055,name,Metapa
+07,056,Mitontic,484007056,name,Mitontic
+07,057,Motozintla,484007057,name,Motozintla
+07,058,Nicolás Ruíz,484007058,name,Nicolás Ruíz
+07,059,Ocosingo,484007059,name,"Ocosingo, San Juan Cancuc, Benemérito de las Américas, Marqués de Comillas"
+07,060,Ocotepec,484007060,name,Ocotepec
+07,061,Ocozocoautla de Espinosa,484007061,name,"Ocozocoautla de Espinosa, Tecpatán, Mezcalapa"
+07,062,Ostuacán,484007062,name,Ostuacán
+07,063,Osumacinta,484007063,name,Osumacinta
+07,064,Oxchuc,484007064,name,Oxchuc
+07,065,Palenque,484007065,name,Palenque
+07,066,Pantelhó,484007066,name,Pantelhó
+07,067,Pantepec,484007067,name,Pantepec
+07,068,Pichucalco,484007068,name,Pichucalco
+07,069,Pijijiapan,484007069,name,Pijijiapan
+07,070,El Porvenir,484007070,name,El Porvenir
+07,071,Villa Comaltitlán,484007071,name,Villa Comaltitlán
+07,072,Pueblo Nuevo Solistahuacán,484007072,name,"Pueblo Nuevo Solistahuacán, Rayón, Rincón Chamula San Pedro, Tapilula"
+07,073,Rayón,484007072,name,"Pueblo Nuevo Solistahuacán, Rayón, Rincón Chamula San Pedro, Tapilula"
+07,074,Reforma,484007074,name,Reforma
+07,075,Las Rosas,484007075,name,Las Rosas
+07,076,Sabanilla,484007076,name,Sabanilla
+07,077,Salto de Agua,484007077,name,Salto de Agua
+07,078,San Cristóbal de las Casas,484007078,name,San Cristóbal de las Casas
+07,079,San Fernando,484007079,name,San Fernando
+07,080,Siltepec,484007080,name,"Siltepec, Capitán Luis Ángel Vidal, Honduras de la Sierra"
+07,081,Simojovel,484007081,name,"Simojovel, San Andrés Duraznal"
+07,082,Sitalá,484007082,name,Sitalá
+07,083,Socoltenango,484007083,name,Socoltenango
+07,084,Solosuchiapa,484007084,name,Solosuchiapa
+07,085,Soyaló,484007085,name,Soyaló
+07,086,Suchiapa,484007086,name,Suchiapa
+07,087,Suchiate,484007087,name,Suchiate
+07,088,Sunuapa,484007088,name,Sunuapa
+07,089,Tapachula,484007089,name,Tapachula
+07,090,Tapalapa,484007090,name,Tapalapa
+07,091,Tapilula,484007072,name,"Pueblo Nuevo Solistahuacán, Rayón, Rincón Chamula San Pedro, Tapilula"
+07,092,Tecpatán,484007061,name,"Ocozocoautla de Espinosa, Tecpatán, Mezcalapa"
+07,093,Tenejapa,484007093,name,Tenejapa
+07,094,Teopisca,484007094,name,Teopisca
+07,096,Tila,484007095,name,Tila
+07,097,Tonalá,484007096,name,Tonalá
+07,098,Totolapa,484007097,name,Totolapa
+07,099,La Trinitaria,484007098,name,La Trinitaria
+07,100,Tumbalá,484007099,name,Tumbalá
+07,101,Tuxtla Gutiérrez,484007100,name,Tuxtla Gutiérrez
+07,102,Tuxtla Chico,484007101,name,Tuxtla Chico
+07,103,Tuzantán,484007102,name,Tuzantán
+07,104,Tzimol,484007103,name,Tzimol
+07,105,Unión Juárez,484007104,name,Unión Juárez
+07,106,Venustiano Carranza,484007105,name,Venustiano Carranza
+07,107,Villa Corzo,484007106,name,"Villa Corzo, El Parral"
+07,108,Villaflores,484007107,name,Villaflores
+07,109,Yajalón,484007108,name,Yajalón
+07,110,San Lucas,484007109,name,San Lucas
+07,111,Zinacantán,484007110,name,Zinacantán
+07,112,San Juan Cancuc,484007059,name,"Ocosingo, San Juan Cancuc, Benemérito de las Américas, Marqués de Comillas"
+07,113,Aldama,484007026,name,"Chenalhó, Aldama"
+07,114,Benemérito de las Américas,484007059,name,"Ocosingo, San Juan Cancuc, Benemérito de las Américas, Marqués de Comillas"
+07,115,Maravilla Tenejapa,484007052,name,"Las Margaritas, Maravilla Tenejapa"
+07,116,Marqués de Comillas,484007059,name,"Ocosingo, San Juan Cancuc, Benemérito de las Américas, Marqués de Comillas"
+07,117,Montecristo de Guerrero,484007008,fuzzy 0.96,"Angel Albino Corzo, Monte Cristo de Guerrero"
+07,118,San Andrés Duraznal,484007081,name,"Simojovel, San Andrés Duraznal"
+07,119,Santiago el Pinar,484007049,name,"Larráinzar, Santiago el Pinar"
+07,120,Capitán Luis Ángel Vidal,484007080,name,"Siltepec, Capitán Luis Ángel Vidal, Honduras de la Sierra"
+07,121,Rincón Chamula San Pedro,484007072,name,"Pueblo Nuevo Solistahuacán, Rayón, Rincón Chamula San Pedro, Tapilula"
+07,122,El Parral,484007106,name,"Villa Corzo, El Parral"
+07,123,Emiliano Zapata,484007002,name,"Acala, Chiapa de Corzo, Emiliano Zapata"
+07,124,Mezcalapa,484007061,name,"Ocozocoautla de Espinosa, Tecpatán, Mezcalapa"
+07,125,Honduras de la Sierra,484007080,name,"Siltepec, Capitán Luis Ángel Vidal, Honduras de la Sierra"
+08,001,Ahumada,484008001,name,Ahumada
+08,002,Aldama,484008002,name,Aldama
+08,003,Allende,484008003,name,Allende
+08,004,Aquiles Serdán,484008004,name,Aquiles Serdán
+08,005,Ascensión,484008005,name,Ascensión
+08,006,Bachíniva,484008006,name,Bachíniva
+08,007,Balleza,484008007,name,"Balleza, Batopilas, Guachochi"
+08,008,Batopilas | Batopilas de Manuel Gómez Morín,484008007,name,"Balleza, Batopilas, Guachochi"
+08,009,Bocoyna,484008008,name,Bocoyna
+08,010,Buenaventura,484008009,name,Buenaventura
+08,011,Camargo,484008010,name,Camargo
+08,012,Carichí,484008011,name,Carichí
+08,013,Casas Grandes,484008012,name,Casas Grandes
+08,014,Coronado,484008013,name,Coronado
+08,015,Coyame del Sotol,484008014,name,Coyame del Sotol
+08,016,La Cruz,484008015,name,La Cruz
+08,017,Cuauhtémoc,484008016,name,Cuauhtémoc
+08,018,Cusihuiriachi,484008017,name,Cusihuiriachi
+08,019,Chihuahua,484008018,name,Chihuahua
+08,020,Chínipas,484008019,name,Chínipas
+08,021,Delicias,484008020,name,Delicias
+08,022,Dr. Belisario Domínguez,484008021,name,Dr. Belisario Domínguez
+08,023,Galeana,484008022,name,Galeana
+08,024,Santa Isabel,484008023,name,Santa Isabel
+08,025,Gómez Farías,484008024,name,Gómez Farías
+08,026,Gran Morelos,484008025,name,Gran Morelos
+08,027,Guachochi,484008007,name,"Balleza, Batopilas, Guachochi"
+08,028,Guadalupe,484008026,name,Guadalupe
+08,029,Guadalupe y Calvo,484008027,name,Guadalupe y Calvo
+08,030,Guazapares,484008028,name,Guazapares
+08,031,Guerrero,484008029,name,Guerrero
+08,032,Hidalgo del Parral,484008030,name,Hidalgo del Parral
+08,033,Huejotitán,484008031,name,Huejotitán
+08,034,Ignacio Zaragoza,484008032,name,Ignacio Zaragoza
+08,035,Janos,484008033,name,Janos
+08,036,Jiménez,484008034,name,Jiménez
+08,037,Juárez,484008035,name,Juárez
+08,038,Julimes,484008036,name,Julimes
+08,039,López,484008037,name,López
+08,040,Madera,484008038,name,Madera
+08,041,Maguarichi,484008039,name,Maguarichi
+08,042,Manuel Benavides,484008040,name,Manuel Benavides
+08,043,Matachí,484008041,name,Matachí
+08,044,Matamoros,484008042,name,Matamoros
+08,045,Meoqui,484008043,name,Meoqui
+08,046,Morelos,484008044,name,Morelos
+08,047,Moris,484008045,name,Moris
+08,048,Namiquipa,484008046,name,Namiquipa
+08,049,Nonoava,484008047,name,Nonoava
+08,050,Nuevo Casas Grandes,484008048,name,Nuevo Casas Grandes
+08,051,Ocampo,484008049,name,Ocampo
+08,052,Ojinaga,484008050,name,Ojinaga
+08,053,Praxedis G. Guerrero,484008051,name,Praxedis G. Guerrero
+08,054,Riva Palacio,484008052,name,Riva Palacio
+08,055,Rosales,484008053,name,Rosales
+08,056,Rosario,484008054,name,Rosario
+08,057,San Francisco de Borja,484008055,name,San Francisco de Borja
+08,058,San Francisco de Conchos,484008056,name,San Francisco de Conchos
+08,059,San Francisco del Oro,484008057,name,San Francisco del Oro
+08,060,Santa Bárbara,484008058,name,Santa Bárbara
+08,061,Satevó,484008059,name,Satevó
+08,062,Saucillo,484008060,name,Saucillo
+08,063,Temósachic | Temósachi,484008061,name,Temósachic
+08,064,El Tule,484008062,name,El Tule
+08,065,Urique,484008063,name,Urique
+08,066,Uruachi,484008064,name,Uruachi
+08,067,Valle de Zaragoza,484008065,name,Valle de Zaragoza
+09,002,Azcapotzalco,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+09,003,Coyoacán,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+09,004,Cuajimalpa de Morelos,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+09,005,Gustavo A. Madero,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+09,006,Iztacalco,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+09,007,Iztapalapa,484009002,name,"Iztapalapa, Xochimilco"
+09,008,La Magdalena Contreras,484009003,name,La Magdalena Contreras
+09,009,Milpa Alta,484009004,name,Milpa Alta
+09,010,Álvaro Obregón,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+09,011,Tláhuac,484009005,name,Tláhuac
+09,012,Tlalpan,484009006,name,Tlalpan
+09,013,Xochimilco,484009002,name,"Iztapalapa, Xochimilco"
+09,014,Benito Juárez,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+09,015,Cuauhtémoc,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+09,016,Miguel Hidalgo,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+09,017,Venustiano Carranza,484009001,name,"Azcapotzalco, Coyoacán, Cuajimalpa de Morelos, Gustavo A. Madero, Iztacalco, Álvaro Obregón, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza"
+10,001,Canatlán,484010001,name,"Canatlán, Nuevo Ideal"
+10,002,Canelas,484010002,name,Canelas
+10,003,Coneto de Comonfort,484010003,name,Coneto de Comonfort
+10,004,Cuencamé,484010004,name,Cuencamé
+10,005,Durango,484010005,name,Durango
+10,006,General Simón Bolívar,484010006,name,General Simón Bolívar
+10,007,Gómez Palacio,484010007,name,Gómez Palacio
+10,008,Guadalupe Victoria,484010008,name,Guadalupe Victoria
+10,009,Guanaceví,484010009,name,Guanaceví
+10,010,Hidalgo,484010010,name,Hidalgo
+10,011,Indé,484010011,name,Indé
+10,012,Lerdo,484010012,name,Lerdo
+10,013,Mapimí,484010013,name,Mapimí
+10,014,Mezquital,484010014,name,Mezquital
+10,015,Nazas,484010015,name,Nazas
+10,016,Nombre de Dios,484010016,name,Nombre de Dios
+10,017,Ocampo,484010017,name,Ocampo
+10,018,El Oro,484010018,name,El Oro
+10,019,Otáez,484010019,name,Otáez
+10,020,Pánuco de Coronado,484010020,name,Pánuco de Coronado
+10,021,Peñón Blanco,484010021,name,Peñón Blanco
+10,022,Poanas,484010022,name,Poanas
+10,023,Pueblo Nuevo,484010023,name,Pueblo Nuevo
+10,024,Rodeo,484010024,name,Rodeo
+10,025,San Bernardo,484010025,name,San Bernardo
+10,026,San Dimas,484010026,name,San Dimas
+10,027,San Juan de Guadalupe,484010027,name,San Juan de Guadalupe
+10,028,San Juan del Río,484010028,name,San Juan del Río
+10,029,San Luis del Cordero,484010029,name,San Luis del Cordero
+10,030,San Pedro del Gallo,484010030,name,San Pedro del Gallo
+10,031,Santa Clara,484010031,name,Santa Clara
+10,032,Santiago Papasquiaro,484010032,name,Santiago Papasquiaro
+10,033,Súchil,484010033,name,Súchil
+10,034,Tamazula,484010034,name,Tamazula
+10,035,Tepehuanes,484010035,name,Tepehuanes
+10,036,Tlahualilo,484010036,name,Tlahualilo
+10,037,Topia,484010037,name,Topia
+10,038,Vicente Guerrero,484010038,name,Vicente Guerrero
+10,039,Nuevo Ideal,484010001,name,"Canatlán, Nuevo Ideal"
+11,001,Abasolo,484011001,name,Abasolo
+11,002,Acámbaro,484011002,name,Acámbaro
+11,003,San Miguel de Allende,484011003,code,Allende
+11,004,Apaseo el Alto,484011004,name,Apaseo el Alto
+11,005,Apaseo el Grande,484011005,name,Apaseo el Grande
+11,006,Atarjea,484011006,name,Atarjea
+11,007,Celaya,484011007,name,Celaya
+11,008,Manuel Doblado,484011008,name,Manuel Doblado
+11,009,Comonfort,484011009,name,Comonfort
+11,010,Coroneo,484011010,name,Coroneo
+11,011,Cortazar,484011011,name,Cortazar
+11,012,Cuerámaro,484011012,name,Cuerámaro
+11,013,Doctor Mora,484011013,name,Doctor Mora
+11,014,Dolores Hidalgo Cuna de la Independencia Nacional | Dolores Hidalgo Cuna de la Independencia Nal.,484011014,name,Dolores Hidalgo Cuna de la Independencia Nacional
+11,015,Guanajuato,484011015,name,Guanajuato
+11,016,Huanímaro,484011016,name,Huanímaro
+11,017,Irapuato,484011017,name,Irapuato
+11,018,Jaral del Progreso,484011018,name,Jaral del Progreso
+11,019,Jerécuaro,484011019,name,Jerécuaro
+11,020,León,484011020,name,León
+11,021,Moroleón,484011021,name,Moroleón
+11,022,Ocampo,484011022,name,Ocampo
+11,023,Pénjamo,484011023,name,Pénjamo
+11,024,Pueblo Nuevo,484011024,name,Pueblo Nuevo
+11,025,Purísima del Rincón,484011025,name,Purísima del Rincón
+11,026,Romita,484011026,name,Romita
+11,027,Salamanca,484011027,name,Salamanca
+11,028,Salvatierra,484011028,name,Salvatierra
+11,029,San Diego de la Unión,484011029,name,San Diego de la Unión
+11,030,San Felipe,484011030,name,San Felipe
+11,031,San Francisco del Rincón,484011031,name,San Francisco del Rincón
+11,032,San José Iturbide,484011032,name,San José Iturbide
+11,033,San Luis de la Paz,484011033,name,San Luis de la Paz
+11,034,Santa Catarina,484011034,name,Santa Catarina
+11,035,Santa Cruz de Juventino Rosas,484011035,name,Santa Cruz de Juventino Rosas
+11,036,Santiago Maravatío,484011036,name,Santiago Maravatío
+11,037,Silao | Silao de la Victoria,484011037,name,Silao de la Victoria
+11,038,Tarandacuao,484011038,name,Tarandacuao
+11,039,Tarimoro,484011039,name,Tarimoro
+11,040,Tierra Blanca,484011040,name,Tierra Blanca
+11,041,Uriangato,484011041,name,Uriangato
+11,042,Valle de Santiago,484011042,name,Valle de Santiago
+11,043,Victoria,484011043,name,Victoria
+11,044,Villagrán,484011044,name,Villagrán
+11,045,Xichú,484011045,name,Xichú
+11,046,Yuriria,484011046,name,Yuriria
+12,001,Acapulco de Juárez,484012001,name,Acapulco de Juárez
+12,002,Ahuacuotzingo,484012002,name,Ahuacuotzingo
+12,003,Ajuchitlán del Progreso,484012003,name,Ajuchitlán del Progreso
+12,004,Alcozauca de Guerrero,484012004,name,Alcozauca de Guerrero
+12,005,Alpoyeca,484012005,name,Alpoyeca
+12,006,Apaxtla,484012006,name,Apaxtla
+12,007,Arcelia,484012007,name,Arcelia
+12,008,Atenango del Río,484012008,name,Atenango del Río
+12,009,Atlamajalcingo del Monte,484012009,name,Atlamajalcingo del Monte
+12,010,Atlixtac,484012010,name,Atlixtac
+12,011,Atoyac de Álvarez,484012011,name,Atoyac de Álvarez
+12,012,Ayutla de los Libres,484012012,name,Ayutla de los Libres
+12,013,Azoyú,484012013,name,"Azoyú, Marquelia, Juchitán"
+12,014,Benito Juárez,484012014,name,Benito Juárez
+12,015,Buenavista de Cuéllar,484012015,name,Buenavista de Cuéllar
+12,016,Coahuayutla de José María Izazaga,484012016,name,Coahuayutla de José María Izazaga
+12,017,Cocula,484012017,name,Cocula
+12,018,Copala,484012018,name,Copala
+12,019,Copalillo,484012019,name,Copalillo
+12,020,Copanatoyac,484012020,name,Copanatoyac
+12,021,Coyuca de Benítez,484012021,name,Coyuca de Benítez
+12,022,Coyuca de Catalán,484012022,name,Coyuca de Catalán
+12,023,Cuajinicuilapa,484012023,name,Cuajinicuilapa
+12,024,Cualác,484012024,name,Cualác
+12,025,Cuautepec,484012025,name,Cuautepec
+12,026,Cuetzala del Progreso,484012026,name,Cuetzala del Progreso
+12,027,Cutzamala de Pinzón,484012027,name,Cutzamala de Pinzón
+12,028,Chilapa de Álvarez,484012028,name,"Chilapa de Álvarez, José Joaquín de Herrera"
+12,029,Chilpancingo de los Bravo,484012029,name,Chilpancingo de los Bravo
+12,030,Florencio Villarreal,484012030,name,Florencio Villarreal
+12,031,General Canuto A. Neri,484012031,name,General Canuto A. Neri
+12,032,General Heliodoro Castillo,484012032,name,General Heliodoro Castillo
+12,033,Huamuxtitlán,484012033,name,Huamuxtitlán
+12,034,Huitzuco de los Figueroa,484012034,name,Huitzuco de los Figueroa
+12,035,Iguala de la Independencia,484012035,name,Iguala de la Independencia
+12,036,Igualapa,484012036,name,Igualapa
+12,037,Ixcateopan de Cuauhtémoc,484012037,name,Ixcateopan de Cuauhtémoc
+12,038,Zihuatanejo de Azueta | José Azueta,484012038,code,"Zihuatanejo Azueta, La Union de Isidoro Montes de Oca"
+12,039,Juan R. Escudero,484012039,name,Juan R. Escudero
+12,040,Leonardo Bravo,484012040,name,Leonardo Bravo
+12,041,Malinaltepec,484012041,name,"Malinaltepec, Iliatenco"
+12,042,Mártir de Cuilapan,484012042,name,Mártir de Cuilapan
+12,043,Metlatónoc,484012043,name,"Metlatónoc, Cochoapa el Grande"
+12,044,Mochitlán,484012044,name,Mochitlán
+12,045,Olinalá | Olinalá ,484012045,name,Olinalá
+12,046,Ometepec,484012046,name,Ometepec
+12,047,Pedro Ascencio Alquisiras,484012047,name,Pedro Ascencio Alquisiras
+12,048,Petatlán,484012048,name,Petatlán
+12,049,Pilcaya,484012049,name,Pilcaya
+12,050,Pungarabato,484012050,name,Pungarabato
+12,051,Quechultenango,484012051,name,Quechultenango
+12,052,San Luis Acatlán,484012052,name,San Luis Acatlán
+12,053,San Marcos,484012053,name,San Marcos
+12,054,San Miguel Totolapan,484012054,name,San Miguel Totolapan
+12,055,Taxco de Alarcón,484012055,name,Taxco de Alarcón
+12,056,Tecoanapa,484012056,name,Tecoanapa
+12,057,Técpan de Galeana,484012057,name,Técpan de Galeana
+12,058,Teloloapan,484012058,name,Teloloapan
+12,059,Tepecoacuilco de Trujano,484012059,name,Tepecoacuilco de Trujano
+12,060,Tetipac,484012060,name,Tetipac
+12,061,Tixtla de Guerrero,484012061,name,Tixtla de Guerrero
+12,062,Tlacoachistlahuaca,484012062,name,Tlacoachistlahuaca
+12,063,Tlacoapa,484012063,name,Tlacoapa
+12,064,Tlalchapa,484012064,name,Tlalchapa
+12,065,Tlalixtaquilla de Maldonado,484012065,name,Tlalixtaquilla de Maldonado
+12,066,Tlapa de Comonfort,484012066,name,Tlapa de Comonfort
+12,067,Tlapehuala,484012067,name,Tlapehuala
+12,068,La Unión de Isidoro Montes de Oca,484012038,name,"Zihuatanejo Azueta, La Union de Isidoro Montes de Oca"
+12,069,Xalpatláhuac,484012068,name,Xalpatláhuac
+12,070,Xochihuehuetlán,484012069,name,Xochihuehuetlán
+12,071,Xochistlahuaca,484012070,name,Xochistlahuaca
+12,072,Zapotitlán Tablas,484012071,name,"Zapotitlán Tablas, Acatepec"
+12,073,Zirándaro,484012072,name,Zirándaro
+12,074,Zitlala,484012073,name,Zitlala
+12,075,Eduardo Neri,484012074,name,Eduardo Neri
+12,076,Acatepec,484012071,name,"Zapotitlán Tablas, Acatepec"
+12,077,Marquelia,484012013,name,"Azoyú, Marquelia, Juchitán"
+12,078,Cochoapa el Grande,484012043,name,"Metlatónoc, Cochoapa el Grande"
+12,079,José Joaquín de Herrera | José Joaquin de Herrera,484012028,name,"Chilapa de Álvarez, José Joaquín de Herrera"
+12,080,Juchitán,484012013,name,"Azoyú, Marquelia, Juchitán"
+12,081,Iliatenco,484012041,name,"Malinaltepec, Iliatenco"
+13,001,Acatlán,484013001,name,Acatlán
+13,002,Acaxochitlán,484013002,name,Acaxochitlán
+13,003,Actopan,484013003,name,Actopan
+13,004,Agua Blanca de Iturbide,484013004,name,Agua Blanca de Iturbide
+13,005,Ajacuba,484013005,name,Ajacuba
+13,006,Alfajayucan,484013006,name,Alfajayucan
+13,007,Almoloya,484013007,name,Almoloya
+13,008,Apan,484013008,name,Apan
+13,009,El Arenal,484013009,name,El Arenal
+13,010,Atitalaquia,484013010,name,Atitalaquia
+13,011,Atlapexco,484013011,name,Atlapexco
+13,012,Atotonilco el Grande,484013012,name,Atotonilco el Grande
+13,013,Atotonilco de Tula,484013013,name,Atotonilco de Tula
+13,014,Calnali,484013014,name,Calnali
+13,015,Cardonal,484013015,name,Cardonal
+13,016,Cuautepec de Hinojosa,484013016,name,Cuautepec de Hinojosa
+13,017,Chapantongo,484013017,name,Chapantongo
+13,018,Chapulhuacán,484013018,name,Chapulhuacán
+13,019,Chilcuautla,484013019,name,"Chilcuautla, Progreso de Obregón"
+13,020,Eloxochitlán,484013020,name,Eloxochitlán
+13,021,Emiliano Zapata,484013021,name,Emiliano Zapata
+13,022,Epazoyucan,484013022,name,Epazoyucan
+13,023,Francisco I. Madero,484013023,name,Francisco I. Madero
+13,024,Huasca de Ocampo,484013024,name,Huasca de Ocampo
+13,025,Huautla,484013025,name,Huautla
+13,026,Huazalingo,484013026,name,Huazalingo
+13,027,Huehuetla,484013027,name,Huehuetla
+13,028,Huejutla de Reyes,484013028,name,Huejutla de Reyes
+13,029,Huichapan,484013029,name,Huichapan
+13,030,Ixmiquilpan,484013030,name,Ixmiquilpan
+13,031,Jacala de Ledezma,484013031,name,Jacala de Ledezma
+13,032,Jaltocán,484013032,name,Jaltocán
+13,033,Juárez Hidalgo,484013033,name,Juárez Hidalgo
+13,034,Lolotla,484013034,name,Lolotla
+13,035,Metepec,484013035,name,Metepec
+13,036,San Agustín Metzquititlán,484013036,name,San Agustín Metzquititlán
+13,037,Metztitlán,484013037,name,Metztitlán
+13,038,Mineral del Chico,484013038,name,Mineral del Chico
+13,039,Mineral del Monte,484013039,name,Mineral del Monte
+13,040,La Misión,484013040,name,La Misión
+13,041,Mixquiahuala de Juárez,484013041,name,Mixquiahuala de Juárez
+13,042,Molango de Escamilla,484013042,name,Molango de Escamilla
+13,043,Nicolás Flores,484013043,name,Nicolás Flores
+13,044,Nopala de Villagrán,484013044,name,Nopala de Villagrán
+13,045,Omitlán de Juárez,484013045,name,Omitlán de Juárez
+13,046,San Felipe Orizatlán,484013046,name,San Felipe Orizatlan
+13,047,Pacula,484013047,name,Pacula
+13,048,Pachuca de Soto,484013048,name,Pachuca de Soto
+13,049,Pisaflores,484013049,name,Pisaflores
+13,050,Progreso de Obregón,484013019,name,"Chilcuautla, Progreso de Obregón"
+13,051,Mineral de la Reforma,484013050,name,Mineral de La Reforma
+13,052,San Agustín Tlaxiaca,484013051,name,San Agustín Tlaxiaca
+13,053,San Bartolo Tutotepec,484013052,name,San Bartolo Tutotepec
+13,054,San Salvador,484013053,name,San Salvador
+13,055,Santiago de Anaya,484013054,name,Santiago de Anaya
+13,056,Santiago Tulantepec de Lugo Guerrero,484013055,name,Santiago Tulantepec de Lugo Guerrero
+13,057,Singuilucan,484013056,name,Singuilucan
+13,058,Tasquillo,484013057,name,Tasquillo
+13,059,Tecozautla,484013058,name,Tecozautla
+13,060,Tenango de Doria,484013059,name,Tenango de Doria
+13,061,Tepeapulco,484013060,name,Tepeapulco
+13,062,Tepehuacán de Guerrero,484013061,name,Tepehuacán de Guerrero
+13,063,Tepeji del Río de Ocampo,484013062,name,Tepeji del Río de Ocampo
+13,064,Tepetitlán,484013063,name,Tepetitlán
+13,065,Tetepango,484013064,name,"Tetepango, Tlahuelilpan"
+13,066,Villa de Tezontepec,484013065,name,Villa de Tezontepec
+13,067,Tezontepec de Aldama,484013066,name,Tezontepec de Aldama
+13,068,Tianguistengo,484013067,name,Tianguistengo
+13,069,Tizayuca,484013068,name,Tizayuca
+13,070,Tlahuelilpan,484013064,name,"Tetepango, Tlahuelilpan"
+13,071,Tlahuiltepa,484013069,name,Tlahuiltepa
+13,072,Tlanalapa,484013070,name,Tlanalapa
+13,073,Tlanchinol,484013071,name,Tlanchinol
+13,074,Tlaxcoapan,484013072,name,Tlaxcoapan
+13,075,Tolcayuca,484013073,name,Tolcayuca
+13,076,Tula de Allende,484013074,name,Tula de Allende
+13,077,Tulancingo de Bravo,484013075,name,Tulancingo de Bravo
+13,078,Xochiatipan,484013076,name,Xochiatipan
+13,079,Xochicoatlán,484013077,name,Xochicoatlán
+13,080,Yahualica,484013078,name,Yahualica
+13,081,Zacualtipán de Ángeles,484013079,name,Zacualtipán de Ángeles
+13,082,Zapotlán de Juárez,484013080,name,Zapotlán de Juárez
+13,083,Zempoala,484013081,name,Zempoala
+13,084,Zimapán,484013082,name,Zimapán
+14,001,Acatic,484014001,name,Acatic
+14,002,Acatlán de Juárez,484014002,name,Acatlán de Juárez
+14,003,Ahualulco de Mercado,484014003,name,Ahualulco de Mercado
+14,004,Amacueca,484014004,name,Amacueca
+14,005,Amatitán,484014005,name,Amatitán
+14,006,Ameca,484014006,name,Ameca
+14,007,San Juanito de Escobedo,484014007,name,San Juanito de Escobedo
+14,008,Arandas,484014008,name,"Arandas, San Ignacio Cerro Gordo"
+14,009,El Arenal,484014009,name,El Arenal
+14,010,Atemajac de Brizuela,484014010,name,Atemajac de Brizuela
+14,011,Atengo,484014011,name,Atengo
+14,012,Atenguillo,484014012,name,Atenguillo
+14,013,Atotonilco el Alto,484014013,name,Atotonilco el Alto
+14,014,Atoyac,484014014,name,Atoyac
+14,015,Autlán de Navarro,484014015,name,Autlán de Navarro
+14,016,Ayotlán,484014016,name,Ayotlán
+14,017,Ayutla,484014017,name,Ayutla
+14,018,La Barca,484014018,name,La Barca
+14,019,Bolaños,484014019,name,Bolaños
+14,020,Cabo Corrientes,484014020,name,Cabo Corrientes
+14,021,Casimiro Castillo,484014021,name,Casimiro Castillo
+14,022,Cihuatlán,484014022,name,Cihuatlán
+14,023,Zapotlán el Grande,484014023,name,Zapotlán el Grande
+14,024,Cocula,484014024,name,Cocula
+14,025,Colotlán,484014025,name,Colotlán
+14,026,Concepción de Buenos Aires,484014026,name,Concepción de Buenos Aires
+14,027,Cuautitlán de García Barragán,484014027,name,Cuautitlán de García Barragán
+14,028,Cuautla,484014028,name,Cuautla
+14,029,Cuquío,484014029,name,Cuquío
+14,030,Chapala,484014030,name,Chapala
+14,031,Chimaltitán,484014031,name,Chimaltitán
+14,032,Chiquilistlán,484014032,name,Chiquilistlán
+14,033,Degollado,484014033,name,Degollado
+14,034,Ejutla,484014034,name,Ejutla
+14,035,Encarnación de Díaz,484014035,name,Encarnación de Díaz
+14,036,Etzatlán,484014036,name,Etzatlán
+14,037,El Grullo,484014037,name,El Grullo
+14,038,Guachinango,484014038,name,Guachinango
+14,039,Guadalajara,484014039,name,Guadalajara
+14,040,Hostotipaquillo,484014040,name,Hostotipaquillo
+14,041,Huejúcar,484014041,name,Huejúcar
+14,042,Huejuquilla el Alto,484014042,name,Huejuquilla el Alto
+14,043,La Huerta,484014043,name,La Huerta
+14,044,Ixtlahuacán de los Membrillos,484014044,name,Ixtlahuacán de los Membrillos
+14,045,Ixtlahuacán del Río,484014045,name,Ixtlahuacán del Río
+14,046,Jalostotitlán,484014046,name,Jalostotitlán
+14,047,Jamay,484014047,name,Jamay
+14,048,Jesús María,484014048,name,Jesús María
+14,049,Jilotlán de los Dolores,484014049,name,Jilotlán de los Dolores
+14,050,Jocotepec,484014050,name,Jocotepec
+14,051,Juanacatlán,484014051,name,Juanacatlán
+14,052,Juchitlán,484014052,name,Juchitlán
+14,053,Lagos de Moreno,484014053,name,Lagos de Moreno
+14,054,El Limón,484014054,name,El Limón
+14,055,Magdalena,484014055,name,Magdalena
+14,056,Santa María del Oro,484014056,name,Santa Maria del Oro
+14,057,La Manzanilla de la Paz,484014057,name,La Manzanilla de la Paz
+14,058,Mascota,484014058,name,Mascota
+14,059,Mazamitla,484014059,name,Mazamitla
+14,060,Mexticacán,484014060,name,Mexticacán
+14,061,Mezquitic,484014061,name,Mezquitic
+14,062,Mixtlán,484014062,name,Mixtlán
+14,063,Ocotlán,484014063,name,Ocotlán
+14,064,Ojuelos de Jalisco,484014064,name,Ojuelos de Jalisco
+14,065,Pihuamo,484014065,name,Pihuamo
+14,066,Poncitlán,484014066,name,Poncitlán
+14,067,Puerto Vallarta,484014067,name,Puerto Vallarta
+14,068,Villa Purificación,484014068,name,Villa Purificación
+14,069,Quitupan,484014069,name,Quitupan
+14,070,El Salto,484014070,name,El Salto
+14,071,San Cristóbal de la Barranca,484014071,name,San Cristóbal de la Barranca
+14,072,San Diego de Alejandría,484014072,name,San Diego de Alejandría
+14,073,San Juan de los Lagos,484014073,name,San Juan de los Lagos
+14,074,San Julián,484014074,name,San Julián
+14,075,San Marcos,484014075,name,San Marcos
+14,076,San Martín de Bolaños,484014076,name,San Martín de Bolaños
+14,077,San Martín Hidalgo,484014077,code,San Martin de Hidalgo
+14,078,San Miguel el Alto,484014078,name,San Miguel el Alto
+14,079,Gómez Farías,484014079,name,Gómez Farías
+14,080,San Sebastián del Oeste,484014080,name,San Sebastián del Oeste
+14,081,Santa María de los Ángeles,484014081,name,Santa María de los Ángeles
+14,082,Sayula,484014082,name,Sayula
+14,083,Tala,484014083,name,Tala
+14,084,Talpa de Allende,484014084,name,Talpa de Allende
+14,085,Tamazula de Gordiano,484014085,name,Tamazula de Gordiano
+14,086,Tapalpa,484014086,name,Tapalpa
+14,087,Tecalitlán,484014087,name,Tecalitlán
+14,088,Tecolotlán,484014088,name,Tecolotlán
+14,089,Techaluta de Montenegro,484014089,name,Techaluta de Montenegro
+14,090,Tenamaxtlán,484014090,name,Tenamaxtlán
+14,091,Teocaltiche,484014091,name,Teocaltiche
+14,092,Teocuitatlán de Corona,484014092,name,Teocuitatlán de Corona
+14,093,Tepatitlán de Morelos,484014093,name,Tepatitlán de Morelos
+14,094,Tequila,484014094,name,Tequila
+14,095,Teuchitlán,484014095,name,Teuchitlán
+14,096,Tizapán el Alto,484014096,name,Tizapán el Alto
+14,097,Tlajomulco de Zúñiga,484014097,name,Tlajomulco de Zúñiga
+14,098,Tlaquepaque | San Pedro Tlaquepaque,484014098,name,San Pedro Tlaquepaque
+14,099,Tolimán,484014099,name,Tolimán
+14,100,Tomatlán,484014100,name,Tomatlán
+14,101,Tonalá,484014101,name,Tonalá
+14,102,Tonaya,484014102,name,Tonaya
+14,103,Tonila,484014103,name,Tonila
+14,104,Totatiche,484014104,name,Totatiche
+14,105,Tototlán,484014105,name,Tototlán
+14,106,Tuxcacuesco,484014106,name,Tuxcacuesco
+14,107,Tuxcueca,484014107,name,Tuxcueca
+14,108,Tuxpan,484014108,name,Tuxpan
+14,109,Unión de San Antonio,484014109,name,Unión de San Antonio
+14,110,Unión de Tula,484014110,name,Unión de Tula
+14,111,Valle de Guadalupe,484014111,name,Valle de Guadalupe
+14,112,Valle de Juárez,484014112,name,Valle de Juárez
+14,113,San Gabriel,484014113,name,San Gabriel
+14,114,Villa Corona,484014114,name,Villa Corona
+14,115,Villa Guerrero,484014115,name,Villa Guerrero
+14,116,Villa Hidalgo,484014116,name,Villa Hidalgo
+14,117,Cañadas de Obregón,484014117,name,Cañadas de Obregón
+14,118,Yahualica de González Gallo,484014118,name,Yahualica de González Gallo
+14,119,Zacoalco de Torres,484014119,name,Zacoalco de Torres
+14,120,Zapopan,484014120,name,Zapopan
+14,121,Zapotiltic,484014121,name,Zapotiltic
+14,122,Zapotitlán de Vadillo,484014122,name,Zapotitlán de Vadillo
+14,123,Zapotlán del Rey,484014123,name,Zapotlán del Rey
+14,124,Zapotlanejo,484014124,name,Zapotlanejo
+14,125,San Ignacio Cerro Gordo,484014008,name,"Arandas, San Ignacio Cerro Gordo"
+15,001,Acambay | Acambay de Ruíz Castañeda,484015001,name,Acambay de Ruíz Castañeda
+15,002,Acolman,484015002,name,Acolman
+15,003,Aculco,484015003,name,Aculco
+15,004,Almoloya de Alquisiras,484015004,name,Almoloya de Alquisiras
+15,005,Almoloya de Juárez,484015005,name,Almoloya de Juárez
+15,006,Almoloya del Río,484015006,name,Almoloya del Rio
+15,007,Amanalco,484015007,name,Amanalco
+15,008,Amatepec,484015008,name,Amatepec
+15,009,Amecameca,484015009,name,Amecameca
+15,010,Apaxco,484015010,name,Apaxco
+15,011,Atenco,484015011,name,"Atenco, Chimalhuacán, Ecatepec de Morelos, Nezahualcóyotl, Texcoco, Tlalnepantla de Baz"
+15,012,Atizapán,484015012,name,Atizapán
+15,013,Atizapán de Zaragoza,484015013,name,Atizapán de Zaragoza
+15,014,Atlacomulco,484015014,name,Atlacomulco
+15,015,Atlautla,484015015,name,Atlautla
+15,016,Axapusco,484015016,name,Axapusco
+15,017,Ayapango,484015017,name,Ayapango
+15,018,Calimaya,484015018,name,Calimaya
+15,019,Capulhuac,484015019,name,Capulhuac
+15,020,Coacalco de Berriozábal,484015020,name,Coacalco de Berriozábal
+15,021,Coatepec Harinas,484015021,name,Coatepec Harinas
+15,022,Cocotitlán,484015022,name,Cocotitlán
+15,023,Coyotepec,484015023,name,Coyotepec
+15,024,Cuautitlán,484015024,name,"Cuautitlán, Tepotzotlán, Tultitlán, Cuautitlán Izcalli"
+15,025,Chalco,484015025,name,"Chalco, Valle de Chalco Solidaridad"
+15,026,Chapa de Mota,484015026,name,Chapa de Mota
+15,027,Chapultepec,484015027,name,Chapultepec
+15,028,Chiautla,484015028,name,Chiautla
+15,029,Chicoloapan,484015029,name,Chicoloapan
+15,030,Chiconcuac,484015030,name,Chiconcuac
+15,031,Chimalhuacán,484015011,name,"Atenco, Chimalhuacán, Ecatepec de Morelos, Nezahualcóyotl, Texcoco, Tlalnepantla de Baz"
+15,032,Donato Guerra,484015031,name,Donato Guerra
+15,033,Ecatepec de Morelos,484015011,name,"Atenco, Chimalhuacán, Ecatepec de Morelos, Nezahualcóyotl, Texcoco, Tlalnepantla de Baz"
+15,034,Ecatzingo,484015032,name,Ecatzingo
+15,035,Huehuetoca,484015033,name,Huehuetoca
+15,036,Hueypoxtla,484015034,name,Hueypoxtla
+15,037,Huixquilucan,484015035,name,Huixquilucan
+15,038,Isidro Fabela,484015036,name,Isidro Fabela
+15,039,Ixtapaluca,484015037,name,Ixtapaluca
+15,040,Ixtapan de la Sal,484015038,name,Ixtapan de la Sal
+15,041,Ixtapan del Oro,484015039,name,Ixtapan del Oro
+15,042,Ixtlahuaca,484015040,name,Ixtlahuaca
+15,043,Xalatlaco,484015041,name,Xalatlaco
+15,044,Jaltenco,484015042,name,"Jaltenco, Tonanitla"
+15,045,Jilotepec,484015043,name,Jilotepec
+15,046,Jilotzingo,484015044,name,Jilotzingo
+15,047,Jiquipilco,484015045,name,Jiquipilco
+15,048,Jocotitlán,484015046,name,Jocotitlán
+15,049,Joquicingo,484015047,name,Joquicingo
+15,050,Juchitepec,484015048,name,Juchitepec
+15,051,Lerma,484015049,name,Lerma
+15,052,Malinalco,484015050,name,Malinalco
+15,053,Melchor Ocampo,484015051,name,Melchor Ocampo
+15,054,Metepec,484015052,name,Metepec
+15,055,Mexicaltzingo,484015053,name,Mexicaltzingo
+15,056,Morelos,484015054,name,Morelos
+15,057,Naucalpan de Juárez,484015055,name,Naucalpan de Juárez
+15,058,Nezahualcóyotl,484015011,name,"Atenco, Chimalhuacán, Ecatepec de Morelos, Nezahualcóyotl, Texcoco, Tlalnepantla de Baz"
+15,059,Nextlalpan,484015056,name,Nextlalpan
+15,060,Nicolás Romero,484015057,name,Nicolás Romero
+15,061,Nopaltepec,484015058,name,Nopaltepec
+15,062,Ocoyoacac,484015059,name,Ocoyoacac
+15,063,Ocuilan,484015060,name,Ocuilan
+15,064,El Oro,484015061,name,El Oro
+15,065,Otumba,484015062,name,Otumba
+15,066,Otzoloapan,484015063,name,Otzoloapan
+15,067,Otzolotepec,484015064,name,Otzolotepec
+15,068,Ozumba,484015065,name,Ozumba
+15,069,Papalotla,484015066,name,Papalotla
+15,070,La Paz,484015067,name,La Paz
+15,071,Polotitlán,484015068,name,Polotitlán
+15,072,Rayón,484015069,name,Rayón
+15,073,San Antonio la Isla,484015070,name,San Antonio la Isla
+15,074,San Felipe del Progreso,484015071,name,"San Felipe del Progreso, San José del Rincón"
+15,075,San Martín de las Pirámides,484015072,name,San Martín de las Pirámides
+15,076,San Mateo Atenco,484015073,name,San Mateo Atenco
+15,077,San Simón de Guerrero,484015074,name,San Simón de Guerrero
+15,078,Santo Tomás,484015075,name,Santo Tomás
+15,079,Soyaniquilpan de Juárez,484015076,name,Soyaniquilpan de Juárez
+15,080,Sultepec,484015077,name,Sultepec
+15,081,Tecámac,484015078,name,Tecámac
+15,082,Tejupilco,484015079,name,"Tejupilco, Luvianos"
+15,083,Temamatla,484015080,name,Temamatla
+15,084,Temascalapa,484015081,name,Temascalapa
+15,085,Temascalcingo,484015082,name,Temascalcingo
+15,086,Temascaltepec,484015083,name,Temascaltepec
+15,087,Temoaya,484015084,name,Temoaya
+15,088,Tenancingo,484015085,name,Tenancingo
+15,089,Tenango del Aire,484015086,name,Tenango del Aire
+15,090,Tenango del Valle,484015087,name,Tenango del Valle
+15,091,Teoloyucan | Teoloyucán,484015088,name,Teoloyucan
+15,092,Teotihuacán,484015089,name,Teotihuacán
+15,093,Tepetlaoxtoc,484015090,name,Tepetlaoxtoc
+15,094,Tepetlixpa,484015091,name,Tepetlixpa
+15,095,Tepotzotlán,484015024,name,"Cuautitlán, Tepotzotlán, Tultitlán, Cuautitlán Izcalli"
+15,096,Tequixquiac,484015092,name,Tequixquiac
+15,097,Texcaltitlán,484015093,name,Texcaltitlán
+15,098,Texcalyacac,484015094,name,Texcalyacac
+15,099,Texcoco,484015011,name,"Atenco, Chimalhuacán, Ecatepec de Morelos, Nezahualcóyotl, Texcoco, Tlalnepantla de Baz"
+15,100,Tezoyuca,484015095,name,Tezoyuca
+15,101,Tianguistenco,484015096,name,Tianguistenco
+15,102,Timilpan,484015097,name,Timilpan
+15,103,Tlalmanalco,484015098,name,Tlalmanalco
+15,104,Tlalnepantla de Baz,484015011,name,"Atenco, Chimalhuacán, Ecatepec de Morelos, Nezahualcóyotl, Texcoco, Tlalnepantla de Baz"
+15,105,Tlatlaya,484015099,name,Tlatlaya
+15,106,Toluca,484015100,name,Toluca
+15,107,Tonatico,484015101,name,Tonatico
+15,108,Tultepec,484015102,name,Tultepec
+15,109,Tultitlán,484015024,name,"Cuautitlán, Tepotzotlán, Tultitlán, Cuautitlán Izcalli"
+15,110,Valle de Bravo,484015103,name,Valle de Bravo
+15,111,Villa de Allende,484015104,name,Villa de Allende
+15,112,Villa del Carbón,484015105,name,Villa del Carbón
+15,113,Villa Guerrero,484015106,name,Villa Guerrero
+15,114,Villa Victoria,484015107,name,Villa Victoria
+15,115,Xonacatlán,484015108,name,Xonacatlán
+15,116,Zacazonapan,484015109,name,Zacazonapan
+15,117,Zacualpan,484015110,name,Zacualpan
+15,118,Zinacantepec,484015111,name,Zinacantepec
+15,119,Zumpahuacán,484015112,name,Zumpahuacan
+15,120,Zumpango,484015113,name,Zumpango
+15,121,Cuautitlán Izcalli,484015024,name,"Cuautitlán, Tepotzotlán, Tultitlán, Cuautitlán Izcalli"
+15,122,Valle de Chalco Solidaridad,484015025,name,"Chalco, Valle de Chalco Solidaridad"
+15,123,Luvianos,484015079,name,"Tejupilco, Luvianos"
+15,124,San José del Rincón,484015071,name,"San Felipe del Progreso, San José del Rincón"
+15,125,Tonanitla,484015042,name,"Jaltenco, Tonanitla"
+16,001,Acuitzio,484016001,name,Acuitzio
+16,002,Aguililla,484016002,name,Aguililla
+16,003,Álvaro Obregón,484016003,name,Álvaro Obregón
+16,004,Angamacutiro,484016004,name,"Angamacutiro, Puruándiro, José Sixto Verduzco"
+16,005,Angangueo,484016005,name,Angangueo
+16,006,Apatzingán,484016006,name,Apatzingán
+16,007,Aporo,484016007,name,Aporo
+16,008,Aquila,484016008,name,Aquila
+16,009,Ario,484016009,name,Ario
+16,010,Arteaga,484016010,name,Arteaga
+16,011,Briseñas,484016011,name,Briseñas
+16,012,Buenavista,484016012,name,Buenavista
+16,013,Carácuaro,484016013,name,Carácuaro
+16,014,Coahuayana,484016014,name,Coahuayana
+16,015,Coalcomán de Vázquez Pallares,484016015,name,Coalcomán de Vázquez Pallares
+16,016,Coeneo,484016016,name,Coeneo
+16,017,Contepec,484016017,name,"Contepec, Epitacio Huerta"
+16,018,Copándaro,484016018,name,Copándaro
+16,019,Cotija,484016019,name,Cotija
+16,020,Cuitzeo,484016020,name,Cuitzeo
+16,021,Charapan,484016021,name,Charapan
+16,022,Charo,484016022,name,Charo
+16,023,Chavinda,484016023,name,Chavinda
+16,024,Cherán,484016024,name,Cherán
+16,025,Chilchota,484016025,name,Chilchota
+16,026,Chinicuila,484016026,name,Chinicuila
+16,027,Chucándiro,484016027,name,Chucándiro
+16,028,Churintzio,484016028,name,Churintzio
+16,029,Churumuco,484016029,name,Churumuco
+16,030,Ecuandureo,484016030,name,Ecuandureo
+16,031,Epitacio Huerta,484016017,name,"Contepec, Epitacio Huerta"
+16,032,Erongarícuaro,484016031,name,Erongarícuaro
+16,033,Gabriel Zamora,484016032,name,Gabriel Zamora
+16,034,Hidalgo,484016033,name,Hidalgo
+16,035,La Huacana,484016034,name,La Huacana
+16,036,Huandacareo,484016035,name,Huandacareo
+16,037,Huaniqueo,484016036,name,Huaniqueo
+16,038,Huetamo,484016037,name,Huetamo
+16,039,Huiramba,484016038,name,Huiramba
+16,040,Indaparapeo,484016039,name,Indaparapeo
+16,041,Irimbo,484016040,name,Irimbo
+16,042,Ixtlán,484016041,name,Ixtlán
+16,043,Jacona,484016042,name,Jacona
+16,044,Jiménez,484016043,name,Jiménez
+16,045,Jiquilpan,484016044,name,"Jiquilpan, Marcos Castellanos"
+16,046,Juárez,484016045,name,Juárez
+16,047,Jungapeo,484016046,name,Jungapeo
+16,048,Lagunillas,484016047,name,Lagunillas
+16,049,Madero,484016048,name,Madero
+16,050,Maravatío,484016049,name,Maravatío
+16,051,Marcos Castellanos,484016044,name,"Jiquilpan, Marcos Castellanos"
+16,052,Lázaro Cárdenas,484016050,name,Lázaro Cárdenas
+16,053,Morelia,484016051,name,Morelia
+16,054,Morelos,484016052,name,Morelos
+16,055,Múgica,484016053,name,Múgica
+16,056,Nahuatzen,484016054,name,Nahuatzen
+16,057,Nocupétaro,484016055,name,Nocupétaro
+16,058,Nuevo Parangaricutiro,484016056,name,Nuevo Parangaricutiro
+16,059,Nuevo Urecho,484016057,name,Nuevo Urecho
+16,060,Numarán,484016058,name,Numarán
+16,061,Ocampo,484016059,name,Ocampo
+16,062,Pajacuarán,484016060,name,Pajacuarán
+16,063,Panindícuaro,484016061,name,Panindícuaro
+16,064,Parácuaro,484016062,name,Parácuaro
+16,065,Paracho,484016063,name,Paracho
+16,066,Pátzcuaro,484016064,name,Pátzcuaro
+16,067,Penjamillo,484016065,name,Penjamillo
+16,068,Peribán,484016066,name,Peribán
+16,069,La Piedad,484016067,name,La Piedad
+16,070,Purépero,484016068,name,Purépero
+16,071,Puruándiro,484016004,name,"Angamacutiro, Puruándiro, José Sixto Verduzco"
+16,072,Queréndaro,484016069,name,Queréndaro
+16,073,Quiroga,484016070,name,Quiroga
+16,074,Cojumatlán de Régules,484016071,name,Cojumatlán de Régules
+16,075,Los Reyes,484016072,name,Los Reyes
+16,076,Sahuayo,484016073,name,Sahuayo
+16,077,San Lucas,484016074,name,San Lucas
+16,078,Santa Ana Maya,484016075,name,Santa Ana Maya
+16,079,Salvador Escalante,484016076,name,Salvador Escalante
+16,080,Senguio,484016077,name,Senguio
+16,081,Susupuato,484016078,name,Susupuato
+16,082,Tacámbaro,484016079,name,Tacámbaro
+16,083,Tancítaro,484016080,name,Tancítaro
+16,084,Tangamandapio,484016081,name,Tangamandapio
+16,085,Tangancícuaro,484016082,name,Tangancícuaro
+16,086,Tanhuato,484016083,name,Tanhuato
+16,087,Taretan,484016084,name,Taretan
+16,088,Tarímbaro,484016085,name,Tarimbaro
+16,089,Tepalcatepec,484016086,name,Tepalcatepec
+16,090,Tingambato,484016087,name,Tingambato
+16,091,Tingüindín,484016088,name,Tingüindín
+16,092,Tiquicheo de Nicolás Romero,484016089,name,Tiquicheo de Nicolás Romero
+16,093,Tlalpujahua,484016090,name,Tlalpujahua
+16,094,Tlazazalca,484016091,name,Tlazazalca
+16,095,Tocumbo,484016092,name,Tocumbo
+16,096,Tumbiscatío,484016093,name,Tumbiscatío
+16,097,Turicato,484016094,name,Turicato
+16,098,Tuxpan,484016095,name,Tuxpan
+16,099,Tuzantla,484016096,name,Tuzantla
+16,100,Tzintzuntzan,484016097,name,Tzintzuntzan
+16,101,Tzitzio,484016098,name,Tzitzio
+16,102,Uruapan,484016099,name,Uruapan
+16,103,Venustiano Carranza,484016100,name,Venustiano Carranza
+16,104,Villamar,484016101,name,Villamar
+16,105,Vista Hermosa,484016102,name,Vista Hermosa
+16,106,Yurécuaro,484016103,name,Yurécuaro
+16,107,Zacapu,484016104,name,Zacapu
+16,108,Zamora,484016105,name,Zamora
+16,109,Zináparo,484016106,name,Zináparo
+16,110,Zinapécuaro,484016107,name,Zinapécuaro
+16,111,Ziracuaretiro,484016108,name,Ziracuaretiro
+16,112,Zitácuaro,484016109,name,Zitácuaro
+16,113,José Sixto Verduzco,484016004,name,"Angamacutiro, Puruándiro, José Sixto Verduzco"
+17,001,Amacuzac,484017001,name,Amacuzac
+17,002,Atlatlahucan,484017002,name,Atlatlahucan
+17,003,Axochiapan,484017003,name,Axochiapan
+17,004,Ayala,484017004,name,Ayala
+17,005,Coatlán del Río,484017005,name,Coatlán del Río
+17,006,Cuautla,484017006,name,Cuautla
+17,007,Cuernavaca,484017007,name,Cuernavaca
+17,008,Emiliano Zapata,484017008,name,Emiliano Zapata
+17,009,Huitzilac,484017009,name,Huitzilac
+17,010,Jantetelco,484017010,name,Jantetelco
+17,011,Jiutepec,484017011,name,Jiutepec
+17,012,Jojutla,484017012,name,Jojutla
+17,013,Jonacatepec | Jonacatepec de Leandro Valle,484017013,name,Jonacatepec
+17,014,Mazatepec,484017014,name,Mazatepec
+17,015,Miacatlán,484017015,name,"Miacatlán, Coatetelco"
+17,016,Ocuituco,484017016,name,Ocuituco
+17,017,Puente de Ixtla,484017017,name,"Puente de Ixtla, Xoxocotla"
+17,018,Temixco,484017018,name,Temixco
+17,019,Tepalcingo,484017019,name,Tepalcingo
+17,020,Tepoztlán,484017020,name,Tepoztlán
+17,021,Tetecala,484017021,name,Tetecala
+17,022,Tetela del Volcán,484017022,name,"Tetela del Volcán, Hueyapan"
+17,023,Tlalnepantla,484017023,name,Tlalnepantla
+17,024,Tlaltizapán | Tlaltizapán de Zapata,484017024,name,Tlaltizapán de Zapata
+17,025,Tlaquiltenango,484017025,name,Tlaquiltenango
+17,026,Tlayacapan,484017026,name,Tlayacapan
+17,027,Totolapan,484017027,name,Totolapan
+17,028,Xochitepec,484017028,name,Xochitepec
+17,029,Yautepec,484017029,name,Yautepec
+17,030,Yecapixtla,484017030,name,Yecapixtla
+17,031,Zacatepec | Zacatepec de Hidalgo,484017031,name,Zacatepec de Hidalgo
+17,032,Zacualpan | Zacualpan de Amilpas,484017032,name,"Zacualpan de Amilpas, Temoac"
+17,033,Temoac,484017032,name,"Zacualpan de Amilpas, Temoac"
+17,034,Coatetelco,484017015,name,"Miacatlán, Coatetelco"
+17,035,Xoxocotla,484017017,name,"Puente de Ixtla, Xoxocotla"
+17,036,Hueyapan,484017022,name,"Tetela del Volcán, Hueyapan"
+18,001,Acaponeta,484018001,name,Acaponeta
+18,002,Ahuacatlán,484018002,name,Ahuacatlán
+18,003,Amatlán de Cañas,484018003,name,Amatlán de Cañas
+18,004,Compostela,484018004,name,"Compostela, Bahía de Banderas"
+18,005,Huajicori,484018005,name,Huajicori
+18,006,Ixtlán del Río,484018006,name,Ixtlán del Río
+18,007,Jala,484018007,name,Jala
+18,008,Xalisco,484018008,name,Xalisco
+18,009,Del Nayar,484018009,name,Del Nayar
+18,010,Rosamorada,484018010,name,Rosamorada
+18,011,Ruíz,484018011,name,Ruíz
+18,012,San Blas,484018012,name,San Blas
+18,013,San Pedro Lagunillas,484018013,name,San Pedro Lagunillas
+18,014,Santa María del Oro,484018014,name,Santa María del Oro
+18,015,Santiago Ixcuintla,484018015,name,Santiago Ixcuintla
+18,016,Tecuala,484018016,name,Tecuala
+18,017,Tepic,484018017,name,Tepic
+18,018,Tuxpan,484018018,name,Tuxpan
+18,019,La Yesca,484018019,name,La Yesca
+18,020,Bahía de Banderas,484018004,name,"Compostela, Bahía de Banderas"
+19,001,Abasolo,484019001,name,Abasolo
+19,002,Agualeguas,484019002,name,Agualeguas
+19,003,Los Aldamas,484019003,name,Los Aldamas
+19,004,Allende,484019004,name,Allende
+19,005,Anáhuac,484019005,name,Anáhuac
+19,006,Apodaca,484019006,name,Apodaca
+19,007,Aramberri,484019007,name,Aramberri
+19,008,Bustamante,484019008,name,Bustamante
+19,009,Cadereyta Jiménez,484019009,name,Cadereyta Jiménez
+19,010,Carmen | El Carmen,484019010,name,El Carmen
+19,011,Cerralvo,484019011,name,Cerralvo
+19,012,Ciénega de Flores,484019012,name,Ciénega de Flores
+19,013,China,484019013,name,China
+19,014,Dr. Arroyo | Doctor Arroyo,484019014,name,Doctor Arroyo
+19,015,Dr. Coss | Doctor Coss,484019015,name,Doctor Coss
+19,016,Dr. González | Doctor González,484019016,name,Doctor González
+19,017,Galeana,484019017,name,Galeana
+19,018,García,484019018,name,García
+19,019,San Pedro Garza García,484019019,name,San Pedro Garza García
+19,020,Gral. Bravo | General Bravo,484019020,name,General Bravo
+19,021,Gral. Escobedo | General Escobedo,484019021,name,General Escobedo
+19,022,Gral. Terán | General Terán,484019022,name,General Terán
+19,023,Gral. Treviño | General Treviño,484019023,name,General Treviño
+19,024,Gral. Zaragoza | General Zaragoza,484019024,name,General Zaragoza
+19,025,Gral. Zuazua | General Zuazua,484019025,name,General Zuazua
+19,026,Guadalupe,484019026,name,Guadalupe
+19,027,Los Herreras,484019027,name,Los Herreras
+19,028,Higueras,484019028,name,Higueras
+19,029,Hualahuises,484019029,name,Hualahuises
+19,030,Iturbide,484019030,name,Iturbide
+19,031,Juárez,484019031,name,Juárez
+19,032,Lampazos de Naranjo,484019032,name,Lampazos de Naranjo
+19,033,Linares,484019033,name,Linares
+19,034,Marín,484019034,name,Marín
+19,035,Melchor Ocampo,484019035,name,Melchor Ocampo
+19,036,Mier y Noriega,484019036,name,Mier y Noriega
+19,037,Mina,484019037,name,Mina
+19,038,Montemorelos,484019038,name,Montemorelos
+19,039,Monterrey,484019039,name,Monterrey
+19,040,Parás,484019040,name,Parás
+19,041,Pesquería,484019041,name,Pesquería
+19,042,Los Ramones,484019042,name,Los Ramones
+19,043,Rayones,484019043,name,Rayones
+19,044,Sabinas Hidalgo,484019044,name,Sabinas Hidalgo
+19,045,Salinas Victoria,484019045,name,Salinas Victoria
+19,046,San Nicolás de los Garza,484019046,name,San Nicolás de los Garza
+19,047,Hidalgo,484019047,name,Hidalgo
+19,048,Santa Catarina,484019048,name,Santa Catarina
+19,049,Santiago,484019049,name,Santiago
+19,050,Vallecillo,484019050,name,Vallecillo
+19,051,Villaldama,484019051,name,Villaldama
+20,001,Abejones,484020001,name,Abejones
+20,002,Acatlán de Pérez Figueroa,484020002,name,Acatlán de Pérez Figueroa
+20,003,Asunción Cacalotepec,484020003,name,Asunción Cacalotepec
+20,004,Asunción Cuyotepeji,484020004,name,Asunción Cuyotepeji
+20,005,Asunción Ixtaltepec,484020005,name,Asunción Ixtaltepec
+20,006,Asunción Nochixtlán,484020006,name,Asunción Nochixtlán
+20,007,Asunción Ocotlán,484020007,name,Asunción Ocotlán
+20,008,Asunción Tlacolulita,484020008,name,Asunción Tlacolulita
+20,009,Ayotzintepec,484020009,name,Ayotzintepec
+20,010,El Barrio de la Soledad,484020010,name,El Barrio de la Soledad
+20,011,Calihualá,484020011,name,Calihualá
+20,012,Candelaria Loxicha,484020012,name,Candelaria Loxicha
+20,013,Ciénega de Zimatlán,484020013,name,Ciénega de Zimatlán
+20,014,Ciudad Ixtepec,484020014,name,Ciudad Ixtepec
+20,015,Coatecas Altas,484020015,name,Coatecas Altas
+20,016,Coicoyán de las Flores,484020016,name,Coicoyán de las Flores
+20,017,La Compañía,484020017,name,La Compañía
+20,018,Concepción Buenavista,484020018,name,Concepción Buenavista
+20,019,Concepción Pápalo,484020019,name,Concepción Pápalo
+20,020,Constancia del Rosario,484020020,name,Constancia del Rosario
+20,021,Cosolapa,484020021,name,Cosolapa
+20,022,Cosoltepec,484020022,name,Cosoltepec
+20,023,Cuilápam de Guerrero,484020023,name,Cuilápam de Guerrero
+20,024,Cuyamecalco Villa de Zaragoza,484020024,name,Cuyamecalco Villa de Zaragoza
+20,025,Chahuites,484020025,name,Chahuites
+20,026,Chalcatongo de Hidalgo,484020026,name,Chalcatongo de Hidalgo
+20,027,Chiquihuitlán de Benito Juárez,484020027,name,Chiquihuitlán de Benito Juárez
+20,028,Heroica Ciudad de Ejutla de Crespo,484020028,name,Heroica Ciudad de Ejutla de Crespo
+20,029,Eloxochitlán de Flores Magón,484020029,name,Eloxochitlán de Flores Magón
+20,030,El Espinal,484020030,name,El Espinal
+20,031,Tamazulápam del Espíritu Santo,484020031,name,Tamazulápam del Espíritu Santo
+20,032,Fresnillo de Trujano,484020032,name,Fresnillo de Trujano
+20,033,Guadalupe Etla,484020033,name,Guadalupe Etla
+20,034,Guadalupe de Ramírez,484020034,name,Guadalupe de Ramírez
+20,035,Guelatao de Juárez,484020035,name,Guelatao de Juárez
+20,036,Guevea de Humboldt,484020036,name,Guevea de Humboldt
+20,037,Mesones Hidalgo,484020037,name,Mesones Hidalgo
+20,038,Villa Hidalgo,484020038,name,Villa Hidalgo
+20,039,Heroica Ciudad de Huajuapan de León,484020039,name,Heroica Ciudad de Huajuapan de León
+20,040,Huautepec,484020040,name,Huautepec
+20,041,Huautla de Jiménez,484020041,name,Huautla de Jiménez
+20,042,Ixtlán de Juárez,484020042,name,"Ixtlán de Juárez, San Juan Atepec"
+20,043,Heroica Ciudad de Juchitán de Zaragoza | Juchitán de Zaragoza,484020043,name,Heroica Ciudad de Juchitán de Zaragoza
+20,044,Loma Bonita,484020044,name,Loma Bonita
+20,045,Magdalena Apasco,484020045,name,Magdalena Apasco
+20,046,Magdalena Jaltepec,484020046,name,Magdalena Jaltepec
+20,047,Santa Magdalena Jicotlán,484020047,name,Santa Magdalena Jicotlán
+20,048,Magdalena Mixtepec,484020048,name,Magdalena Mixtepec
+20,049,Magdalena Ocotlán,484020049,name,Magdalena Ocotlán
+20,050,Magdalena Peñasco,484020050,name,Magdalena Peñasco
+20,051,Magdalena Teitipac,484020051,name,Magdalena Teitipac
+20,052,Magdalena Tequisistlán,484020052,name,Magdalena Tequisistlán
+20,053,Magdalena Tlacotepec,484020053,name,Magdalena Tlacotepec
+20,054,Magdalena Zahuatlán,484020054,name,Magdalena Zahuatlán
+20,055,Mariscala de Juárez,484020055,name,Mariscala de Juárez
+20,056,Mártires de Tacubaya,484020056,name,Mártires de Tacubaya
+20,057,Matías Romero Avendaño,484020057,name,Matías Romero Avendaño
+20,058,Mazatlán Villa de Flores,484020058,name,Mazatlán Villa de Flores
+20,059,Miahuatlán de Porfirio Díaz,484020059,name,Miahuatlán de Porfirio Díaz
+20,060,Mixistlán de la Reforma,484020060,name,Mixistlán de la Reforma
+20,061,Monjas,484020061,name,Monjas
+20,062,Natividad,484020062,name,Natividad
+20,063,Nazareno Etla,484020063,name,Nazareno Etla
+20,064,Nejapa de Madero,484020064,name,Nejapa de Madero
+20,065,Ixpantepec Nieves,484020065,name,Ixpantepec Nieves
+20,066,Santiago Niltepec,484020066,name,Santiago Niltepec
+20,067,Oaxaca de Juárez,484020067,name,Oaxaca de Juárez
+20,068,Ocotlán de Morelos,484020068,name,Ocotlán de Morelos
+20,069,La Pe,484020069,name,La Pe
+20,070,Pinotepa de Don Luis,484020070,name,Pinotepa de Don Luis
+20,071,Pluma Hidalgo,484020071,name,Pluma Hidalgo
+20,072,San José del Progreso,484020072,name,San José del Progreso
+20,073,Putla Villa de Guerrero,484020073,name,Putla Villa de Guerrero
+20,074,Santa Catarina Quioquitani,484020074,name,Santa Catarina Quioquitani
+20,075,Reforma de Pineda,484020075,name,Reforma de Pineda
+20,076,La Reforma,484020076,name,La Reforma
+20,077,Reyes Etla,484020077,name,Reyes Etla
+20,078,Rojas de Cuauhtémoc,484020078,name,Rojas de Cuauhtémoc
+20,079,Salina Cruz,484020079,name,Salina Cruz
+20,080,San Agustín Amatengo,484020080,name,San Agustín Amatengo
+20,081,San Agustín Atenango,484020081,name,San Agustín Atenango
+20,082,San Agustín Chayuco,484020082,name,San Agustín Chayuco
+20,083,San Agustín de las Juntas,484020083,name,San Agustín de las Juntas
+20,084,San Agustín Etla,484020084,name,San Agustín Etla
+20,085,San Agustín Loxicha,484020085,name,San Agustín Loxicha
+20,086,San Agustín Tlacotepec,484020086,name,San Agustín Tlacotepec
+20,087,San Agustín Yatareni,484020087,name,San Agustín Yatareni
+20,088,San Andrés Cabecera Nueva,484020088,name,San Andrés Cabecera Nueva
+20,089,San Andrés Dinicuiti,484020089,name,San Andrés Dinicuiti
+20,090,San Andrés Huaxpaltepec,484020090,name,San Andrés Huaxpaltepec
+20,091,San Andrés Huayápam,484020091,name,San Andrés Huayápam
+20,092,San Andrés Ixtlahuaca,484020092,name,San Andrés Ixtlahuaca
+20,093,San Andrés Lagunas,484020093,name,San Andrés Lagunas
+20,094,San Andrés Nuxiño,484020094,name,San Andrés Nuxiño
+20,095,San Andrés Paxtlán,484020095,name,San Andrés Paxtlán
+20,096,San Andrés Sinaxtla,484020096,name,San Andrés Sinaxtla
+20,097,San Andrés Solaga,484020097,name,San Andrés Solaga
+20,098,San Andrés Teotilálpam,484020098,name,San Andrés Teotilálpam
+20,099,San Andrés Tepetlapa,484020099,name,San Andrés Tepetlapa
+20,100,San Andrés Yaá,484020100,name,San Andrés Yaá
+20,101,San Andrés Zabache,484020101,name,San Andrés Zabache
+20,102,San Andrés Zautla,484020102,name,San Andrés Zautla
+20,103,San Antonino Castillo Velasco,484020103,name,San Antonino Castillo Velasco
+20,104,San Antonino el Alto,484020104,name,San Antonino el Alto
+20,105,San Antonino Monte Verde,484020105,name,San Antonino Monte Verde
+20,106,San Antonio Acutla,484020106,name,San Antonio Acutla
+20,107,San Antonio de la Cal,484020107,name,San Antonio de la Cal
+20,108,San Antonio Huitepec,484020108,name,San Antonio Huitepec
+20,109,San Antonio Nanahuatípam,484020109,name,"San Antonio Nanahuatípam, Teotitlán de Flores Magón"
+20,110,San Antonio Sinicahua,484020110,name,San Antonio Sinicahua
+20,111,San Antonio Tepetlapa,484020111,name,San Antonio Tepetlapa
+20,112,San Baltazar Chichicápam,484020112,name,San Baltazar Chichicápam
+20,113,San Baltazar Loxicha,484020113,name,San Baltazar Loxicha
+20,114,San Baltazar Yatzachi el Bajo,484020114,name,San Baltazar Yatzachi el Bajo
+20,115,San Bartolo Coyotepec,484020115,name,San Bartolo Coyotepec
+20,116,San Bartolomé Ayautla,484020116,name,San Bartolomé Ayautla
+20,117,San Bartolomé Loxicha,484020117,name,San Bartolomé Loxicha
+20,118,San Bartolomé Quialana,484020118,name,San Bartolomé Quialana
+20,119,San Bartolomé Yucuañe,484020119,name,San Bartolomé Yucuañe
+20,120,San Bartolomé Zoogocho,484020120,name,San Bartolomé Zoogocho
+20,121,San Bartolo Soyaltepec,484020121,name,San Bartolo Soyaltepec
+20,122,San Bartolo Yautepec,484020122,name,San Bartolo Yautepec
+20,123,San Bernardo Mixtepec,484020123,name,San Bernardo Mixtepec
+20,124,San Blas Atempa,484020124,name,San Blas Atempa
+20,125,San Carlos Yautepec,484020125,name,San Carlos Yautepec
+20,126,San Cristóbal Amatlán,484020126,name,San Cristóbal Amatlán
+20,127,San Cristóbal Amoltepec,484020127,name,San Cristóbal Amoltepec
+20,128,San Cristóbal Lachirioag,484020128,name,San Cristóbal Lachirioag
+20,129,San Cristóbal Suchixtlahuaca,484020129,name,San Cristóbal Suchixtlahuaca
+20,130,San Dionisio del Mar,484020130,name,San Dionisio del Mar
+20,131,San Dionisio Ocotepec,484020131,name,San Dionisio Ocotepec
+20,132,San Dionisio Ocotlán,484020132,name,San Dionisio Ocotlán
+20,133,San Esteban Atatlahuca,484020133,name,San Esteban Atatlahuca
+20,134,San Felipe Jalapa de Díaz,484020134,name,San Felipe Jalapa de Díaz
+20,135,San Felipe Tejalápam,484020135,name,San Felipe Tejalápam
+20,136,San Felipe Usila,484020136,name,San Felipe Usila
+20,137,San Francisco Cahuacuá,484020137,name,San Francisco Cahuacuá
+20,138,San Francisco Cajonos,484020138,name,San Francisco Cajonos
+20,139,San Francisco Chapulapa,484020139,name,San Francisco Chapulapa
+20,140,San Francisco Chindúa,484020140,name,San Francisco Chindúa
+20,141,San Francisco del Mar,484020141,name,San Francisco del Mar
+20,142,San Francisco Huehuetlán,484020142,name,San Francisco Huehuetlán
+20,143,San Francisco Ixhuatán,484020143,name,San Francisco Ixhuatán
+20,144,San Francisco Jaltepetongo,484020144,name,San Francisco Jaltepetongo
+20,145,San Francisco Lachigoló,484020145,name,San Francisco Lachigoló
+20,146,San Francisco Logueche,484020146,name,San Francisco Logueche
+20,147,San Francisco Nuxaño,484020147,name,San Francisco Nuxaño
+20,148,San Francisco Ozolotepec,484020148,name,San Francisco Ozolotepec
+20,149,San Francisco Sola,484020149,name,San Francisco Sola
+20,150,San Francisco Telixtlahuaca,484020150,name,San Francisco Telixtlahuaca
+20,151,San Francisco Teopan,484020151,name,San Francisco Teopan
+20,152,San Francisco Tlapancingo,484020152,name,San Francisco Tlapancingo
+20,153,San Gabriel Mixtepec,484020153,name,San Gabriel Mixtepec
+20,154,San Ildefonso Amatlán,484020154,name,San Ildefonso Amatlán
+20,155,San Ildefonso Sola,484020155,name,San Ildefonso Sola
+20,156,San Ildefonso Villa Alta,484020156,name,San Ildefonso Villa Alta
+20,157,San Jacinto Amilpas,484020157,name,San Jacinto Amilpas
+20,158,San Jacinto Tlacotepec,484020158,name,San Jacinto Tlacotepec
+20,159,San Jerónimo Coatlán,484020159,name,San Jerónimo Coatlán
+20,160,San Jerónimo Silacayoapilla,484020160,name,San Jerónimo Silacayoapilla
+20,161,San Jerónimo Sosola,484020161,name,San Jerónimo Sosola
+20,162,San Jerónimo Taviche,484020162,name,San Jerónimo Taviche
+20,163,San Jerónimo Tecóatl,484020163,name,San Jerónimo Tecóatl
+20,164,San Jorge Nuchita,484020164,name,San Jorge Nuchita
+20,165,San José Ayuquila,484020165,name,San José Ayuquila
+20,166,San José Chiltepec,484020166,name,San José Chiltepec
+20,167,San José del Peñasco,484020167,name,San José del Peñasco
+20,168,San José Estancia Grande,484020168,name,San José Estancia Grande
+20,169,San José Independencia,484020169,name,San José Independencia
+20,170,San José Lachiguiri,484020170,name,San José Lachiguiri
+20,171,San José Tenango,484020171,name,San José Tenango
+20,172,San Juan Achiutla,484020172,name,San Juan Achiutla
+20,173,San Juan Atepec,484020042,name,"Ixtlán de Juárez, San Juan Atepec"
+20,174,Ánimas Trujano,484020173,name,Ánimas Trujano
+20,175,San Juan Bautista Atatlahuca,484020174,name,San Juan Bautista Atatlahuca
+20,176,San Juan Bautista Coixtlahuaca,484020175,name,San Juan Bautista Coixtlahuaca
+20,177,San Juan Bautista Cuicatlán,484020176,name,San Juan Bautista Cuicatlán
+20,178,San Juan Bautista Guelache,484020177,name,San Juan Bautista Guelache
+20,179,San Juan Bautista Jayacatlán,484020178,name,San Juan Bautista Jayacatlán
+20,180,San Juan Bautista Lo de Soto,484020179,name,San Juan Bautista lo de Soto
+20,181,San Juan Bautista Suchitepec,484020180,name,San Juan Bautista Suchitepec
+20,182,San Juan Bautista Tlacoatzintepec,484020181,name,San Juan Bautista Tlacoatzintepec
+20,183,San Juan Bautista Tlachichilco,484020182,name,San Juan Bautista Tlachichilco
+20,184,San Juan Bautista Tuxtepec,484020183,name,San Juan Bautista Tuxtepec
+20,185,San Juan Cacahuatepec,484020184,name,San Juan Cacahuatepec
+20,186,San Juan Cieneguilla,484020185,name,San Juan Cieneguilla
+20,187,San Juan Coatzóspam,484020186,name,San Juan Coatzóspam
+20,188,San Juan Colorado,484020187,name,San Juan Colorado
+20,189,San Juan Comaltepec,484020188,name,San Juan Comaltepec
+20,190,San Juan Cotzocón,484020189,name,San Juan Cotzocón
+20,191,San Juan Chicomezúchil,484020190,name,San Juan Chicomezúchil
+20,192,San Juan Chilateca,484020191,name,San Juan Chilateca
+20,193,San Juan del Estado,484020192,name,San Juan del Estado
+20,194,San Juan del Río,484020193,name,San Juan del Río
+20,195,San Juan Diuxi,484020194,name,San Juan Diuxi
+20,196,San Juan Evangelista Analco,484020195,name,San Juan Evangelista Analco
+20,197,San Juan Guelavía,484020196,name,San Juan Guelavía
+20,198,San Juan Guichicovi,484020197,name,San Juan Guichicovi
+20,199,San Juan Ihualtepec,484020198,name,San Juan Ihualtepec
+20,200,San Juan Juquila Mixes,484020199,name,San Juan Juquila Mixes
+20,201,San Juan Juquila Vijanos,484020200,name,San Juan Juquila Vijanos
+20,202,San Juan Lachao,484020201,name,San Juan Lachao
+20,203,San Juan Lachigalla,484020202,name,San Juan Lachigalla
+20,204,San Juan Lajarcia,484020203,name,San Juan Lajarcia
+20,205,San Juan Lalana,484020204,name,San Juan Lalana
+20,206,San Juan de los Cués,484020205,name,San Juan de los Cués
+20,207,San Juan Mazatlán,484020206,name,San Juan Mazatlán
+20,208,San Juan Mixtepec -Dto. 08 - | San Juan Mixtepec - Dto. 08 - | San Juan Mixtepec,484020208,code,San Juan Mixtepec Distrito 26
+20,209,San Juan Mixtepec -Dto. 26 - | San Juan Mixtepec - Dto. 26 - | San Juan Mixtepec,484020209,code,San Juan Ñumí
+20,210,San Juan Ñumí,484020209,name,San Juan Ñumí
+20,211,San Juan Ozolotepec,484020210,name,San Juan Ozolotepec
+20,212,San Juan Petlapa,484020211,name,San Juan Petlapa
+20,213,San Juan Quiahije,484020212,name,San Juan Quiahije
+20,214,San Juan Quiotepec,484020213,name,San Juan Quiotepec
+20,215,San Juan Sayultepec,484020214,name,San Juan Sayultepec
+20,216,San Juan Tabaá,484020215,name,San Juan Tabaá
+20,217,San Juan Tamazola,484020216,name,San Juan Tamazola
+20,218,San Juan Teita,484020217,name,San Juan Teita
+20,219,San Juan Teitipac,484020218,name,San Juan Teitipac
+20,220,San Juan Tepeuxila,484020219,name,San Juan Tepeuxila
+20,221,San Juan Teposcolula,484020220,name,San Juan Teposcolula
+20,222,San Juan Yaeé,484020221,name,San Juan Yaeé
+20,223,San Juan Yatzona,484020222,name,San Juan Yatzona
+20,224,San Juan Yucuita,484020223,name,San Juan Yucuita
+20,225,San Lorenzo,484020224,name,San Lorenzo
+20,226,San Lorenzo Albarradas,484020225,name,San Lorenzo Albarradas
+20,227,San Lorenzo Cacaotepec,484020226,name,San Lorenzo Cacaotepec
+20,228,San Lorenzo Cuaunecuiltitla,484020227,name,San Lorenzo Cuaunecuiltitla
+20,229,San Lorenzo Texmelúcan,484020228,name,San Lorenzo Texmelúcan
+20,230,San Lorenzo Victoria,484020229,name,San Lorenzo Victoria
+20,231,San Lucas Camotlán,484020230,name,San Lucas Camotlán
+20,232,San Lucas Ojitlán,484020231,name,San Lucas Ojitlán
+20,233,San Lucas Quiaviní,484020232,name,San Lucas Quiaviní
+20,234,San Lucas Zoquiápam,484020233,name,San Lucas Zoquiápam
+20,235,San Luis Amatlán,484020234,name,San Luis Amatlán
+20,236,San Marcial Ozolotepec,484020235,name,San Marcial Ozolotepec
+20,237,San Marcos Arteaga,484020236,name,San Marcos Arteaga
+20,238,San Martín de los Cansecos,484020237,name,San Martin de los Cansecos
+20,239,San Martín Huamelúlpam,484020238,name,San Martín Huamelúlpam
+20,240,San Martín Itunyoso,484020239,name,San Martin Itunyoso
+20,241,San Martín Lachilá,484020240,name,San Martín Lachilá
+20,242,San Martín Peras,484020241,name,San Martin Peras
+20,243,San Martín Tilcajete,484020242,name,San Martin Tilcajete
+20,244,San Martín Toxpalan,484020243,name,San Martin Toxpalan
+20,245,San Martín Zacatepec,484020244,name,San Martin Zacatepec
+20,246,San Mateo Cajonos,484020245,name,San Mateo Cajonos
+20,247,Capulálpam de Méndez,484020246,name,Capulálpam de Méndez
+20,248,San Mateo del Mar,484020247,name,San Mateo del Mar
+20,249,San Mateo Yoloxochitlán,484020248,name,San Mateo Yoloxochitlán
+20,250,San Mateo Etlatongo,484020249,name,San Mateo Etlatongo
+20,251,San Mateo Nejápam,484020250,name,San Mateo Nejápam
+20,252,San Mateo Peñasco,484020251,name,San Mateo Peñasco
+20,253,San Mateo Piñas,484020252,name,San Mateo Piñas
+20,254,San Mateo Río Hondo,484020253,name,San Mateo Río Hondo
+20,255,San Mateo Sindihui,484020254,name,San Mateo Sindihui
+20,256,San Mateo Tlapiltepec,484020255,name,San Mateo Tlapiltepec
+20,257,San Melchor Betaza,484020256,name,San Melchor Betaza
+20,258,San Miguel Achiutla,484020257,name,San Miguel Achiutla
+20,259,San Miguel Ahuehuetitlán,484020258,name,San Miguel Ahuehuetitlán
+20,260,San Miguel Aloápam,484020259,name,San Miguel Aloápam
+20,261,San Miguel Amatitlán,484020260,name,San Miguel Amatitlán
+20,262,San Miguel Amatlán,484020261,name,San Miguel Amatlán
+20,263,San Miguel Coatlán,484020262,name,San Miguel Coatlán
+20,264,San Miguel Chicahua,484020263,name,San Miguel Chicahua
+20,265,San Miguel Chimalapa,484020264,name,San Miguel Chimalapa
+20,266,San Miguel del Puerto,484020265,name,San Miguel del Puerto
+20,267,San Miguel del Río,484020266,name,San Miguel del Río
+20,268,San Miguel Ejutla,484020267,name,San Miguel Ejutla
+20,269,San Miguel el Grande,484020268,name,San Miguel el Grande
+20,270,San Miguel Huautla,484020269,name,San Miguel Huautla
+20,271,San Miguel Mixtepec,484020270,name,San Miguel Mixtepec
+20,272,San Miguel Panixtlahuaca,484020271,name,San Miguel Panixtlahuaca
+20,273,San Miguel Peras,484020272,name,San Miguel Peras
+20,274,San Miguel Piedras,484020273,name,San Miguel Piedras
+20,275,San Miguel Quetzaltepec,484020274,name,San Miguel Quetzaltepec
+20,276,San Miguel Santa Flor,484020275,name,San Miguel Santa Flor
+20,277,Villa Sola de Vega,484020276,name,Villa Sola de Vega
+20,278,San Miguel Soyaltepec,484020277,name,San Miguel Soyaltepec
+20,279,San Miguel Suchixtepec,484020278,name,San Miguel Suchixtepec
+20,280,Villa Talea de Castro,484020279,name,Villa Talea de Castro
+20,281,San Miguel Tecomatlán,484020280,name,San Miguel Tecomatlán
+20,282,San Miguel Tenango,484020281,name,San Miguel Tenango
+20,283,San Miguel Tequixtepec,484020282,name,San Miguel Tequixtepec
+20,284,San Miguel Tilquiápam,484020283,name,San Miguel Tilquiápam
+20,285,San Miguel Tlacamama,484020284,name,San Miguel Tlacamama
+20,286,San Miguel Tlacotepec,484020285,name,San Miguel Tlacotepec
+20,287,San Miguel Tulancingo,484020286,name,San Miguel Tulancingo
+20,288,San Miguel Yotao,484020287,name,San Miguel Yotao
+20,289,San Nicolás,484020288,name,San Nicolás
+20,290,San Nicolás Hidalgo,484020289,name,San Nicolás Hidalgo
+20,291,San Pablo Coatlán,484020290,name,San Pablo Coatlán
+20,292,San Pablo Cuatro Venados,484020291,name,San Pablo Cuatro Venados
+20,293,San Pablo Etla,484020292,name,San Pablo Etla
+20,294,San Pablo Huitzo,484020293,name,San Pablo Huitzo
+20,295,San Pablo Huixtepec,484020294,name,San Pablo Huixtepec
+20,296,San Pablo Macuiltianguis,484020295,name,San Pablo Macuiltianguis
+20,297,San Pablo Tijaltepec,484020296,name,San Pablo Tijaltepec
+20,298,San Pablo Villa de Mitla,484020297,name,San Pablo Villa de Mitla
+20,299,San Pablo Yaganiza,484020298,name,San Pablo Yaganiza
+20,300,San Pedro Amuzgos,484020299,name,San Pedro Amuzgos
+20,301,San Pedro Apóstol,484020300,name,San Pedro Apóstol
+20,302,San Pedro Atoyac,484020301,name,San Pedro Atoyac
+20,303,San Pedro Cajonos,484020302,name,San Pedro Cajonos
+20,304,San Pedro Coxcaltepec Cántaros,484020303,name,San Pedro Coxcaltepec Cántaros
+20,305,San Pedro Comitancillo,484020304,name,San Pedro Comitancillo
+20,306,San Pedro el Alto,484020305,name,San Pedro el Alto
+20,307,San Pedro Huamelula,484020306,name,San Pedro Huamelula
+20,308,San Pedro Huilotepec,484020307,name,San Pedro Huilotepec
+20,309,San Pedro Ixcatlán,484020308,name,San Pedro Ixcatlán
+20,310,San Pedro Ixtlahuaca,484020309,name,San Pedro Ixtlahuaca
+20,311,San Pedro Jaltepetongo,484020310,name,San Pedro Jaltepetongo
+20,312,San Pedro Jicayán,484020311,name,San Pedro Jicayán
+20,313,San Pedro Jocotipac,484020312,name,San Pedro Jocotipac
+20,314,San Pedro Juchatengo,484020313,name,San Pedro Juchatengo
+20,315,San Pedro Mártir,484020314,name,San Pedro Mártir
+20,316,San Pedro Mártir Quiechapa,484020315,name,San Pedro Mártir Quiechapa
+20,317,San Pedro Mártir Yucuxaco,484020316,name,San Pedro Mártir Yucuxaco
+20,318,San Pedro Mixtepec -Dto. 22 - | San Pedro Mixtepec - Dto. 22 - | San Pedro Mixtepec,484020318,code,San Pedro Mixtepec - distr. 26
+20,319,San Pedro Mixtepec -Dto. 26 - | San Pedro Mixtepec - Dto. 26 - | San Pedro Mixtepec,484020319,code,San Pedro Molinos
+20,320,San Pedro Molinos,484020319,name,San Pedro Molinos
+20,321,San Pedro Nopala,484020320,name,San Pedro Nopala
+20,322,San Pedro Ocopetatillo,484020321,name,San Pedro Ocopetatillo
+20,323,San Pedro Ocotepec,484020322,name,San Pedro Ocotepec
+20,324,San Pedro Pochutla,484020323,name,San Pedro Pochutla
+20,325,San Pedro Quiatoni,484020324,name,San Pedro Quiatoni
+20,326,San Pedro Sochiápam,484020325,name,San Pedro Sochiápam
+20,327,San Pedro Tapanatepec,484020326,name,San Pedro Tapanatepec
+20,328,San Pedro Taviche,484020327,name,San Pedro Taviche
+20,329,San Pedro Teozacoalco,484020328,name,San Pedro Teozacoalco
+20,330,San Pedro Teutila,484020329,name,San Pedro Teutila
+20,331,San Pedro Tidaá,484020330,name,San Pedro Tidaá
+20,332,San Pedro Topiltepec,484020331,name,San Pedro Topiltepec
+20,333,San Pedro Totolápam | San Pedro Totolapa,484020332,name,San Pedro Totolápam
+20,334,Villa de Tututepec de Melchor Ocampo | Villa de Tututepec,484020333,name,Villa de Tututepec de Melchor Ocampo
+20,335,San Pedro Yaneri,484020334,name,San Pedro Yaneri
+20,336,San Pedro Yólox,484020335,name,San Pedro Yólox
+20,337,San Pedro y San Pablo Ayutla,484020336,name,San Pedro y San Pablo Ayutla
+20,338,Villa de Etla,484020337,name,Villa de Etla
+20,339,San Pedro y San Pablo Teposcolula,484020338,name,San Pedro y San Pablo Teposcolula
+20,340,San Pedro y San Pablo Tequixtepec,484020339,name,San Pedro y San Pablo Tequixtepec
+20,341,San Pedro Yucunama,484020340,name,San Pedro Yucunama
+20,342,San Raymundo Jalpan,484020341,name,San Raymundo Jalpan
+20,343,San Sebastián Abasolo,484020342,name,San Sebastián Abasolo
+20,344,San Sebastián Coatlán,484020343,name,San Sebastián Coatlán
+20,345,San Sebastián Ixcapa,484020344,name,San Sebastián Ixcapa
+20,346,San Sebastián Nicananduta,484020345,name,San Sebastián Nicananduta
+20,347,San Sebastián Río Hondo,484020346,name,San Sebastián Río Hondo
+20,348,San Sebastián Tecomaxtlahuaca,484020347,name,San Sebastián Tecomaxtlahuaca
+20,349,San Sebastián Teitipac,484020348,name,San Sebastián Teitipac
+20,350,San Sebastián Tutla,484020349,name,San Sebastián Tutla
+20,351,San Simón Almolongas,484020350,name,San Simón Almolongas
+20,352,San Simón Zahuatlán,484020351,name,San Simón Zahuatlán
+20,353,Santa Ana,484020352,name,Santa Ana
+20,354,Santa Ana Ateixtlahuaca,484020353,name,Santa Ana Ateixtlahuaca
+20,355,Santa Ana Cuauhtémoc,484020354,name,Santa Ana Cuauhtémoc
+20,356,Santa Ana del Valle,484020355,name,Santa Ana del Valle
+20,357,Santa Ana Tavela,484020356,name,Santa Ana Tavela
+20,358,Santa Ana Tlapacoyan,484020357,name,Santa Ana Tlapacoyan
+20,359,Santa Ana Yareni,484020358,name,Santa Ana Yareni
+20,360,Santa Ana Zegache,484020359,name,Santa Ana Zegache
+20,361,Santa Catalina Quierí,484020360,name,Santa Catalina Quierí
+20,362,Santa Catarina Cuixtla,484020361,name,Santa Catarina Cuixtla
+20,363,Santa Catarina Ixtepeji,484020362,name,Santa Catarina Ixtepeji
+20,364,Santa Catarina Juquila,484020363,name,Santa Catarina Juquila
+20,365,Santa Catarina Lachatao,484020364,name,Santa Catarina Lachatao
+20,366,Santa Catarina Loxicha,484020365,name,Santa Catarina Loxicha
+20,367,Santa Catarina Mechoacán,484020366,name,Santa Catarina Mechoacán
+20,368,Santa Catarina Minas,484020367,name,Santa Catarina Minas
+20,369,Santa Catarina Quiané,484020368,name,Santa Catarina Quiané
+20,370,Santa Catarina Tayata,484020369,name,Santa Catarina Tayata
+20,371,Santa Catarina Ticuá,484020370,name,Santa Catarina Ticuá
+20,372,Santa Catarina Yosonotú,484020371,name,Santa Catarina Yosonotú
+20,373,Santa Catarina Zapoquila,484020372,name,Santa Catarina Zapoquila
+20,374,Santa Cruz Acatepec,484020373,name,Santa Cruz Acatepec
+20,375,Santa Cruz Amilpas,484020374,name,Santa Cruz Amilpas
+20,376,Santa Cruz de Bravo,484020375,name,Santa Cruz de Bravo
+20,377,Santa Cruz Itundujia,484020376,name,Santa Cruz Itundujia
+20,378,Santa Cruz Mixtepec,484020377,name,Santa Cruz Mixtepec
+20,379,Santa Cruz Nundaco,484020378,name,Santa Cruz Nundaco
+20,380,Santa Cruz Papalutla,484020379,name,Santa Cruz Papalutla
+20,381,Santa Cruz Tacache de Mina,484020380,name,Santa Cruz Tacache de Mina
+20,382,Santa Cruz Tacahua,484020381,name,Santa Cruz Tacahua
+20,383,Santa Cruz Tayata,484020382,name,Santa Cruz Tayata
+20,384,Santa Cruz Xitla,484020383,name,Santa Cruz Xitla
+20,385,Santa Cruz Xoxocotlán,484020384,name,Santa Cruz Xoxocotlán
+20,386,Santa Cruz Zenzontepec,484020385,name,Santa Cruz Zenzontepec
+20,387,Santa Gertrudis,484020386,name,Santa Gertrudis
+20,388,Santa Inés del Monte,484020387,name,Santa Inés del Monte
+20,389,Santa Inés Yatzeche,484020388,name,Santa Inés Yatzeche
+20,390,Santa Lucía del Camino,484020389,name,Santa Lucía del Camino
+20,391,Santa Lucía Miahuatlán,484020390,name,Santa Lucía Miahuatlán
+20,392,Santa Lucía Monteverde,484020391,name,Santa Lucía Monteverde
+20,393,Santa Lucía Ocotlán,484020392,name,Santa Lucía Ocotlán
+20,394,Santa María Alotepec,484020393,name,Santa María Alotepec
+20,395,Santa María Apazco,484020394,name,Santa María Apazco
+20,396,Santa María la Asunción,484020395,name,Santa María la Asunción
+20,397,Heroica Ciudad de Tlaxiaco,484020396,name,Heroica Ciudad de Tlaxiaco
+20,398,Ayoquezco de Aldama,484020397,name,Ayoquezco de Aldama
+20,399,Santa María Atzompa,484020398,name,Santa Maria Atzompa
+20,400,Santa María Camotlán,484020399,name,"Santa María Camotlán, Santiago Huajolotitlán"
+20,401,Santa María Colotepec,484020400,name,Santa María Colotepec
+20,402,Santa María Cortijo,484020401,name,Santa María Cortijo
+20,403,Santa María Coyotepec,484020402,name,Santa Maria Coyotepec
+20,404,Santa María Chachoápam,484020403,name,Santa María Chachoápam
+20,405,Villa de Chilapa de Díaz,484020404,name,Villa de Chilapa de Díaz
+20,406,Santa María Chilchotla,484020405,name,Santa María Chilchotla
+20,407,Santa María Chimalapa,484020406,name,Santa María Chimalapa
+20,408,Santa María del Rosario,484020407,name,Santa María del Rosario
+20,409,Santa María del Tule,484020408,name,Santa María del Tule
+20,410,Santa María Ecatepec,484020409,name,Santa María Ecatepec
+20,411,Santa María Guelacé,484020410,name,Santa María Guelacé
+20,412,Santa María Guienagati,484020411,name,Santa María Guienagati
+20,413,Santa María Huatulco,484020412,name,Santa María Huatulco
+20,414,Santa María Huazolotitlán,484020413,name,Santa María Huazolotitlán
+20,415,Santa María Ipalapa,484020414,name,Santa María Ipalapa
+20,416,Santa María Ixcatlán,484020415,name,Santa María Ixcatlán
+20,417,Santa María Jacatepec,484020416,name,Santa María Jacatepec
+20,418,Santa María Jalapa del Marqués,484020417,name,Santa María Jalapa del Marqués
+20,419,Santa María Jaltianguis,484020418,name,Santa María Jaltianguis
+20,420,Santa María Lachixío,484020419,name,Santa María Lachixío
+20,421,Santa María Mixtequilla,484020420,name,Santa María Mixtequilla
+20,422,Santa María Nativitas,484020421,name,Santa María Nativitas
+20,423,Santa María Nduayaco,484020422,name,Santa María Nduayaco
+20,424,Santa María Ozolotepec,484020423,name,Santa María Ozolotepec
+20,425,Santa María Pápalo,484020424,name,Santa María Pápalo
+20,426,Santa María Peñoles,484020425,name,Santa María Peñoles
+20,427,Santa María Petapa,484020426,name,Santa María Petapa
+20,428,Santa María Quiegolani,484020427,name,Santa María Quiegolani
+20,429,Santa María Sola,484020428,name,Santa María Sola
+20,430,Santa María Tataltepec,484020429,name,Santa María Tataltepec
+20,431,Santa María Tecomavaca,484020430,name,Santa María Tecomavaca
+20,432,Santa María Temaxcalapa,484020431,name,Santa María Temaxcalapa
+20,433,Santa María Temaxcaltepec,484020432,name,"Santa María Temaxcaltepec, Santos Reyes Nopala"
+20,434,Santa María Teopoxco,484020433,name,Santa María Teopoxco
+20,435,Santa María Tepantlali,484020434,name,Santa María Tepantlali
+20,436,Santa María Texcatitlán,484020435,name,Santa María Texcatitlán
+20,437,Santa María Tlahuitoltepec,484020436,name,Santa María Tlahuitoltepec
+20,438,Santa María Tlalixtac,484020437,name,Santa María Tlalixtac
+20,439,Santa María Tonameca,484020438,name,Santa María Tonameca
+20,440,Santa María Totolapilla,484020439,name,Santa María Totolapilla
+20,441,Santa María Xadani,484020440,name,Santa María Xadani
+20,442,Santa María Yalina,484020441,name,Santa María Yalina
+20,443,Santa María Yavesía,484020442,name,Santa María Yavesía
+20,444,Santa María Yolotepec,484020443,name,Santa María Yolotepec
+20,445,Santa María Yosoyúa,484020444,name,Santa María Yosoyúa
+20,446,Santa María Yucuhiti,484020445,name,Santa María Yucuhiti
+20,447,Santa María Zacatepec,484020446,name,Santa María Zacatepec
+20,448,Santa María Zaniza,484020447,name,Santa María Zaniza
+20,449,Santa María Zoquitlán,484020448,name,Santa María Zoquitlán
+20,450,Santiago Amoltepec,484020449,name,Santiago Amoltepec
+20,451,Santiago Apoala,484020450,name,Santiago Apoala
+20,452,Santiago Apóstol,484020451,name,Santiago Apóstol
+20,453,Santiago Astata,484020452,name,Santiago Astata
+20,454,Santiago Atitlán,484020453,name,Santiago Atitlán
+20,455,Santiago Ayuquililla,484020454,name,Santiago Ayuquililla
+20,456,Santiago Cacaloxtepec,484020455,name,Santiago Cacaloxtepec
+20,457,Santiago Camotlán,484020456,name,Santiago Camotlán
+20,458,Santiago Comaltepec,484020457,name,Santiago Comaltepec
+20,459,Santiago Chazumba | Villa de Santiago Chazumba,484020458,name,Santiago Chazumba
+20,460,Santiago Choápam,484020459,name,Santiago Choápam
+20,461,Santiago del Río,484020460,name,Santiago del Río
+20,462,Santiago Huajolotitlán,484020399,name,"Santa María Camotlán, Santiago Huajolotitlán"
+20,463,Santiago Huauclilla,484020461,name,Santiago Huauclilla
+20,464,Santiago Ihuitlán Plumas,484020462,name,Santiago Ihuitlán Plumas
+20,465,Santiago Ixcuintepec,484020463,name,Santiago Ixcuintepec
+20,466,Santiago Ixtayutla,484020464,name,Santiago Ixtayutla
+20,467,Santiago Jamiltepec,484020465,name,Santiago Jamiltepec
+20,468,Santiago Jocotepec,484020466,name,Santiago Jocotepec
+20,469,Santiago Juxtlahuaca,484020467,name,Santiago Juxtlahuaca
+20,470,Santiago Lachiguiri,484020468,name,Santiago Lachiguiri
+20,471,Santiago Lalopa,484020469,name,Santiago Lalopa
+20,472,Santiago Laollaga,484020470,name,Santiago Laollaga
+20,473,Santiago Laxopa,484020471,name,Santiago Laxopa
+20,474,Santiago Llano Grande,484020472,name,Santiago Llano Grande
+20,475,Santiago Matatlán,484020473,name,Santiago Matatlán
+20,476,Santiago Miltepec,484020474,name,Santiago Miltepec
+20,477,Santiago Minas,484020475,name,Santiago Minas
+20,478,Santiago Nacaltepec,484020476,name,Santiago Nacaltepec
+20,479,Santiago Nejapilla,484020477,name,Santiago Nejapilla
+20,480,Santiago Nundiche,484020478,name,Santiago Nundiche
+20,481,Santiago Nuyoó,484020479,name,Santiago Nuyoó
+20,482,Santiago Pinotepa Nacional,484020480,name,Santiago Pinotepa Nacional
+20,483,Santiago Suchilquitongo,484020481,name,Santiago Suchilquitongo
+20,484,Santiago Tamazola,484020482,name,Santiago Tamazola
+20,485,Santiago Tapextla,484020483,name,Santiago Tapextla
+20,486,Villa Tejúpam de la Unión,484020484,name,Villa Tejúpam de la Unión
+20,487,Santiago Tenango,484020485,name,Santiago Tenango
+20,488,Santiago Tepetlapa,484020486,name,Santiago Tepetlapa
+20,489,Santiago Tetepec,484020487,name,Santiago Tetepec
+20,490,Santiago Texcalcingo,484020488,name,Santiago Texcalcingo
+20,491,Santiago Textitlán,484020489,name,Santiago Textitlán
+20,492,Santiago Tilantongo,484020490,name,Santiago Tilantongo
+20,493,Santiago Tillo,484020491,name,Santiago Tillo
+20,494,Santiago Tlazoyaltepec,484020492,name,Santiago Tlazoyaltepec
+20,495,Santiago Xanica,484020493,name,Santiago Xanica
+20,496,Santiago Xiacuí,484020494,name,Santiago Xiacuí
+20,497,Santiago Yaitepec,484020495,name,Santiago Yaitepec
+20,498,Santiago Yaveo,484020496,name,Santiago Yaveo
+20,499,Santiago Yolomécatl,484020497,name,Santiago Yolomécatl
+20,500,Santiago Yosondúa,484020498,name,Santiago Yosondúa
+20,501,Santiago Yucuyachi,484020499,name,Santiago Yucuyachi
+20,502,Santiago Zacatepec,484020500,name,Santiago Zacatepec
+20,503,Santiago Zoochila,484020501,name,Santiago Zoochila
+20,504,Nuevo Zoquiápam,484020502,name,Nuevo Zoquiápam
+20,505,Santo Domingo Ingenio,484020503,name,Santo Domingo Ingenio
+20,506,Santo Domingo Albarradas,484020504,name,Santo Domingo Albarradas
+20,507,Santo Domingo Armenta,484020505,name,Santo Domingo Armenta
+20,508,Santo Domingo Chihuitán,484020506,name,Santo Domingo Chihuitán
+20,509,Santo Domingo de Morelos,484020507,name,Santo Domingo de Morelos
+20,510,Santo Domingo Ixcatlán,484020508,name,Santo Domingo Ixcatlán
+20,511,Santo Domingo Nuxaá,484020509,name,Santo Domingo Nuxaá
+20,512,Santo Domingo Ozolotepec,484020510,name,Santo Domingo Ozolotepec
+20,513,Santo Domingo Petapa,484020511,name,Santo Domingo Petapa
+20,514,Santo Domingo Roayaga,484020512,name,Santo Domingo Roayaga
+20,515,Santo Domingo Tehuantepec,484020513,name,Santo Domingo Tehuantepec
+20,516,Santo Domingo Teojomulco,484020514,name,Santo Domingo Teojomulco
+20,517,Santo Domingo Tepuxtepec,484020515,name,Santo Domingo Tepuxtepec
+20,518,Santo Domingo Tlatayápam,484020516,name,Santo Domingo Tlatayápam
+20,519,Santo Domingo Tomaltepec,484020517,name,Santo Domingo Tomaltepec
+20,520,Santo Domingo Tonalá,484020518,name,Santo Domingo Tonalá
+20,521,Santo Domingo Tonaltepec,484020519,name,Santo Domingo Tonaltepec
+20,522,Santo Domingo Xagacía,484020520,name,Santo Domingo Xagacía
+20,523,Santo Domingo Yanhuitlán,484020521,name,Santo Domingo Yanhuitlán
+20,524,Santo Domingo Yodohino,484020522,name,Santo Domingo Yodohino
+20,525,Santo Domingo Zanatepec,484020523,name,Santo Domingo Zanatepec
+20,526,Santos Reyes Nopala,484020432,name,"Santa María Temaxcaltepec, Santos Reyes Nopala"
+20,527,Santos Reyes Pápalo,484020524,name,Santos Reyes Pápalo
+20,528,Santos Reyes Tepejillo,484020525,name,Santos Reyes Tepejillo
+20,529,Santos Reyes Yucuná,484020526,name,Santos Reyes Yucuná
+20,530,Santo Tomás Jalieza,484020527,name,Santo Tomás Jalieza
+20,531,Santo Tomás Mazaltepec,484020528,name,Santo Tomás Mazaltepec
+20,532,Santo Tomás Ocotepec,484020529,name,Santo Tomás Ocotepec
+20,533,Santo Tomás Tamazulapan,484020530,name,Santo Tomás Tamazulapan
+20,534,San Vicente Coatlán,484020531,name,San Vicente Coatlán
+20,535,San Vicente Lachixío,484020532,name,San Vicente Lachixío
+20,536,San Vicente Nuñú,484020533,name,San Vicente Nuñú
+20,537,Silacayoápam,484020534,name,Silacayoápam
+20,538,Sitio de Xitlapehua,484020535,name,Sitio de Xitlapehua
+20,539,Soledad Etla,484020536,name,Soledad Etla
+20,540,Villa de Tamazulápam del Progreso,484020537,name,Villa de Tamazulápam del Progreso
+20,541,Tanetze de Zaragoza,484020538,name,Tanetze de Zaragoza
+20,542,Taniche,484020539,name,Taniche
+20,543,Tataltepec de Valdés,484020540,name,Tataltepec de Valdés
+20,544,Teococuilco de Marcos Pérez,484020541,name,Teococuilco de Marcos Pérez
+20,545,Teotitlán de Flores Magón,484020109,name,"San Antonio Nanahuatípam, Teotitlán de Flores Magón"
+20,546,Teotitlán del Valle,484020542,name,Teotitlán del Valle
+20,547,Teotongo,484020543,name,Teotongo
+20,548,Tepelmeme Villa de Morelos,484020544,name,Tepelmeme Villa de Morelos
+20,549,"Tezoatlán de Segura y Luna | Heroica Villa Tezoatlán de Segura y Luna, Cuna de la Independencia de Oaxaca",484020549,code,Tlalixtac de Cabrera
+20,550,San Jerónimo Tlacochahuaya,484020546,name,San Jerónimo Tlacochahuaya
+20,551,Tlacolula de Matamoros,484020547,name,Tlacolula de Matamoros
+20,552,Tlacotepec Plumas,484020548,name,Tlacotepec Plumas
+20,553,Tlalixtac de Cabrera,484020549,name,Tlalixtac de Cabrera
+20,554,Totontepec Villa de Morelos,484020550,name,Totontepec Villa de Morelos
+20,555,Trinidad Zaachila,484020551,name,Trinidad Zaachila
+20,556,La Trinidad Vista Hermosa,484020552,name,La Trinidad Vista Hermosa
+20,557,Unión Hidalgo,484020553,name,Unión Hidalgo
+20,558,Valerio Trujano,484020554,name,Valerio Trujano
+20,559,San Juan Bautista Valle Nacional,484020555,name,San Juan Bautista Valle Nacional
+20,560,Villa Díaz Ordaz,484020556,name,Villa Díaz Ordaz
+20,561,Yaxe,484020557,name,Yaxe
+20,562,Magdalena Yodocono de Porfirio Díaz,484020558,name,Magdalena Yodocono de Porfirio Díaz
+20,563,Yogana,484020559,name,Yogana
+20,564,Yutanduchi de Guerrero,484020560,name,Yutanduchi de Guerrero
+20,565,Villa de Zaachila,484020561,name,Villa de Zaachila
+20,566,San Mateo Yucutindó | Zapotitlán del Río | San Mateo Yucutindoo,484020562,name,San Mateo Yucutindoo
+20,567,Zapotitlán Lagunas,484020563,name,Zapotitlán Lagunas
+20,568,Zapotitlán Palmas,484020564,name,Zapotitlán Palmas
+20,569,Santa Inés de Zaragoza,484020565,name,Santa Inés de Zaragoza
+20,570,Zimatlán de Álvarez,484020566,name,Zimatlán de Álvarez
+21,001,Acajete,484021001,name,Acajete
+21,002,Acateno,484021002,name,Acateno
+21,003,Acatlán,484021003,name,Acatlán
+21,004,Acatzingo,484021004,name,Acatzingo
+21,005,Acteopan,484021005,name,Acteopan
+21,006,Ahuacatlán,484021006,name,Ahuacatlán
+21,007,Ahuatlán,484021007,name,Ahuatlán
+21,008,Ahuazotepec,484021008,name,Ahuazotepec
+21,009,Ahuehuetitla,484021009,name,Ahuehuetitla
+21,010,Ajalpan,484021010,name,Ajalpan
+21,011,Albino Zertuche,484021011,name,Albino Zertuche
+21,012,Aljojuca,484021012,name,Aljojuca
+21,013,Altepexi,484021013,name,Altepexi
+21,014,Amixtlán,484021014,name,Amixtlán
+21,015,Amozoc,484021015,name,Amozoc
+21,016,Aquixtla,484021016,name,Aquixtla
+21,017,Atempan,484021017,name,Atempan
+21,018,Atexcal,484021018,name,Atexcal
+21,019,Atlixco,484021019,name,Atlixco
+21,020,Atoyatempan,484021020,name,Atoyatempan
+21,021,Atzala,484021021,name,Atzala
+21,022,Atzitzihuacán,484021022,name,Atzitzihuacán
+21,023,Atzitzintla,484021023,name,Atzitzintla
+21,024,Axutla,484021024,name,Axutla
+21,025,Ayotoxco de Guerrero,484021025,name,Ayotoxco de Guerrero
+21,026,Calpan,484021026,name,Calpan
+21,027,Caltepec,484021027,name,Caltepec
+21,028,Camocuautla,484021028,name,Camocuautla
+21,029,Caxhuacan,484021029,name,Caxhuacan
+21,030,Coatepec,484021030,name,Coatepec
+21,031,Coatzingo,484021031,name,Coatzingo
+21,032,Cohetzala,484021032,name,Cohetzala
+21,033,Cohuecan,484021033,name,Cohuecan
+21,034,Coronango,484021034,name,Coronango
+21,035,Coxcatlán,484021035,name,Coxcatlán
+21,036,Coyomeapan,484021036,name,Coyomeapan
+21,037,Coyotepec,484021037,name,Coyotepec
+21,038,Cuapiaxtla de Madero,484021038,name,Cuapiaxtla de Madero
+21,039,Cuautempan,484021039,name,Cuautempan
+21,040,Cuautinchán,484021040,name,Cuautinchán
+21,041,Cuautlancingo,484021041,name,Cuautlancingo
+21,042,Cuayuca de Andrade,484021042,name,Cuayuca de Andrade
+21,043,Cuetzalan del Progreso,484021043,name,Cuetzalan del Progreso
+21,044,Cuyoaco,484021044,name,Cuyoaco
+21,045,Chalchicomula de Sesma,484021045,name,Chalchicomula de Sesma
+21,046,Chapulco,484021046,name,Chapulco
+21,047,Chiautla,484021047,name,Chiautla
+21,048,Chiautzingo,484021048,name,Chiautzingo
+21,049,Chiconcuautla,484021049,name,Chiconcuautla
+21,050,Chichiquila,484021050,name,Chichiquila
+21,051,Chietla,484021051,name,Chietla
+21,052,Chigmecatitlán,484021052,name,Chigmecatitlán
+21,053,Chignahuapan,484021053,name,Chignahuapan
+21,054,Chignautla,484021054,name,Chignautla
+21,055,Chila,484021055,name,Chila
+21,056,Chila de la Sal,484021056,name,Chila de la Sal
+21,057,Honey,484021057,name,Honey
+21,058,Chilchotla,484021058,name,Chilchotla
+21,059,Chinantla,484021059,name,Chinantla
+21,060,Domingo Arenas,484021060,name,Domingo Arenas
+21,061,Eloxochitlán,484021061,name,Eloxochitlán
+21,062,Epatlán,484021062,name,Epatlán
+21,063,Esperanza,484021063,name,Esperanza
+21,064,Francisco Z. Mena,484021064,name,Francisco Z. Mena
+21,065,General Felipe Ángeles,484021065,name,General Felipe Ángeles
+21,066,Guadalupe,484021066,name,Guadalupe
+21,067,Guadalupe Victoria,484021067,name,Guadalupe Victoria
+21,068,Hermenegildo Galeana,484021068,name,Hermenegildo Galeana
+21,069,Huaquechula,484021069,name,Huaquechula
+21,070,Huatlatlauca,484021070,name,Huatlatlauca
+21,071,Huauchinango,484021071,name,Huauchinango
+21,072,Huehuetla,484021072,name,Huehuetla
+21,073,Huehuetlán el Chico,484021073,name,Huehuetlán el Chico
+21,074,Huejotzingo,484021074,name,Huejotzingo
+21,075,Hueyapan,484021075,name,Hueyapan
+21,076,Hueytamalco,484021076,name,Hueytamalco
+21,077,Hueytlalpan,484021077,name,Hueytlalpan
+21,078,Huitzilan de Serdán,484021078,name,Huitzilan de Serdan
+21,079,Huitziltepec,484021079,name,Huitziltepec
+21,080,Atlequizayan,484021080,name,Atlequizayan
+21,081,Ixcamilpa de Guerrero,484021081,name,Ixcamilpa de Guerrero
+21,082,Ixcaquixtla,484021082,name,Ixcaquixtla
+21,083,Ixtacamaxtitlán,484021083,name,Ixtacamaxtitlán
+21,084,Ixtepec,484021084,name,Ixtepec
+21,085,Izúcar de Matamoros,484021085,name,Izúcar de Matamoros
+21,086,Jalpan,484021086,name,Jalpan
+21,087,Jolalpan,484021087,name,Jolalpan
+21,088,Jonotla,484021088,name,Jonotla
+21,089,Jopala,484021089,name,Jopala
+21,090,Juan C. Bonilla,484021090,name,Juan C. Bonilla
+21,091,Juan Galindo,484021091,name,Juan Galindo
+21,092,Juan N. Méndez,484021092,name,Juan N. Mendez
+21,093,Lafragua,484021093,name,Lafragua
+21,094,Libres,484021094,name,Libres
+21,095,La Magdalena Tlatlauquitepec,484021095,name,La Magdalena Tlatlauquitepec
+21,096,Mazapiltepec de Juárez,484021096,name,Mazapiltepec de Juárez
+21,097,Mixtla,484021097,name,Mixtla
+21,098,Molcaxac,484021098,name,Molcaxac
+21,099,Cañada Morelos,484021099,name,Cañada Morelos
+21,100,Naupan,484021100,name,Naupan
+21,101,Nauzontla,484021101,name,Nauzontla
+21,102,Nealtican,484021102,name,Nealtican
+21,103,Nicolás Bravo,484021103,name,Nicolás Bravo
+21,104,Nopalucan,484021104,name,Nopalucan
+21,105,Ocotepec,484021105,name,Ocotepec
+21,106,Ocoyucan,484021106,name,Ocoyucan
+21,107,Olintla,484021107,name,Olintla
+21,108,Oriental,484021108,name,Oriental
+21,109,Pahuatlán,484021109,name,Pahuatlán
+21,110,Palmar de Bravo,484021110,name,Palmar de Bravo
+21,111,Pantepec,484021111,name,Pantepec
+21,112,Petlalcingo,484021112,name,Petlalcingo
+21,113,Piaxtla,484021113,name,Piaxtla
+21,114,Puebla,484021114,name,Puebla
+21,115,Quecholac,484021115,name,Quecholac
+21,116,Quimixtlán,484021116,name,Quimixtlán
+21,117,Rafael Lara Grajales,484021117,name,Rafael Lara Grajales
+21,118,Los Reyes de Juárez,484021118,name,Los Reyes de Juárez
+21,119,San Andrés Cholula,484021119,name,San Andrés Cholula
+21,120,San Antonio Cañada,484021120,name,San Antonio Cañada
+21,121,San Diego la Mesa Tochimiltzingo,484021121,name,San Diego la Mesa Tochimiltzingo
+21,122,San Felipe Teotlalcingo,484021122,name,San Felipe Teotlalcingo
+21,123,San Felipe Tepatlán,484021123,name,San Felipe Tepatlán
+21,124,San Gabriel Chilac,484021124,name,San Gabriel Chilac
+21,125,San Gregorio Atzompa,484021125,name,San Gregorio Atzompa
+21,126,San Jerónimo Tecuanipan,484021126,name,San Jerónimo Tecuanipan
+21,127,San Jerónimo Xayacatlán,484021127,name,San Jerónimo Xayacatlán
+21,128,San José Chiapa,484021128,name,San José Chiapa
+21,129,San José Miahuatlán,484021129,name,San José Miahuatlán
+21,130,San Juan Atenco,484021130,name,San Juan Atenco
+21,131,San Juan Atzompa,484021131,name,San Juan Atzompa
+21,132,San Martín Texmelucan,484021132,name,San Martin Texmelucan
+21,133,San Martín Totoltepec,484021133,name,San Martin Totoltepec
+21,134,San Matías Tlalancaleca,484021134,name,San Matias Tlalancaleca
+21,135,San Miguel Ixitlán,484021135,name,San Miguel Ixitlán
+21,136,San Miguel Xoxtla,484021136,name,San Miguel Xoxtla
+21,137,San Nicolás Buenos Aires,484021137,name,San Nicolás Buenos Aires
+21,138,San Nicolás de los Ranchos,484021138,name,San Nicolás de los Ranchos
+21,139,San Pablo Anicano,484021139,name,San Pablo Anicano
+21,140,San Pedro Cholula,484021140,name,San Pedro Cholula
+21,141,San Pedro Yeloixtlahuaca,484021141,name,San Pedro Yeloixtlahuaca
+21,142,San Salvador el Seco,484021142,name,San Salvador el Seco
+21,143,San Salvador el Verde,484021143,name,San Salvador el Verde
+21,144,San Salvador Huixcolotla,484021144,name,San Salvador Huixcolotla
+21,145,San Sebastián Tlacotepec,484021145,name,San Sebastián Tlacotepec
+21,146,Santa Catarina Tlaltempan,484021146,name,Santa Catarina Tlaltempan
+21,147,Santa Inés Ahuatempan,484021147,name,Santa Inés Ahuatempan
+21,148,Santa Isabel Cholula,484021148,name,Santa Isabel Cholula
+21,149,Santiago Miahuatlán,484021149,name,Santiago Miahuatlán
+21,150,Huehuetlán el Grande,484021150,name,Huehuetlán el Grande
+21,151,Santo Tomás Hueyotlipan,484021151,name,Santo Tomás Hueyotlipan
+21,152,Soltepec,484021152,name,Soltepec
+21,153,Tecali de Herrera,484021153,name,Tecali de Herrera
+21,154,Tecamachalco,484021154,name,Tecamachalco
+21,155,Tecomatlán,484021155,name,Tecomatlán
+21,156,Tehuacán,484021156,name,Tehuacán
+21,157,Tehuitzingo,484021157,name,Tehuitzingo
+21,158,Tenampulco,484021158,name,Tenampulco
+21,159,Teopantlán,484021159,name,Teopantlán
+21,160,Teotlalco,484021160,name,Teotlalco
+21,161,Tepanco de López,484021161,name,Tepanco de López
+21,162,Tepango de Rodríguez,484021162,name,Tepango de Rodríguez
+21,163,Tepatlaxco de Hidalgo,484021163,name,Tepatlaxco de Hidalgo
+21,164,Tepeaca,484021164,name,Tepeaca
+21,165,Tepemaxalco,484021165,name,Tepemaxalco
+21,166,Tepeojuma,484021166,name,Tepeojuma
+21,167,Tepetzintla,484021167,name,Tepetzintla
+21,168,Tepexco,484021168,name,Tepexco
+21,169,Tepexi de Rodríguez,484021169,name,Tepexi de Rodríguez
+21,170,Tepeyahualco,484021170,name,Tepeyahualco
+21,171,Tepeyahualco de Cuauhtémoc,484021171,name,Tepeyahualco de Cuauhtémoc
+21,172,Tetela de Ocampo,484021172,name,Tetela de Ocampo
+21,173,Teteles de Avila Castillo,484021173,name,Teteles de Ávila Castillo
+21,174,Teziutlán,484021174,name,Teziutlán
+21,175,Tianguismanalco,484021175,name,Tianguismanalco
+21,176,Tilapa,484021176,name,Tilapa
+21,177,Tlacotepec de Benito Juárez,484021177,name,Tlacotepec de Benito Juárez
+21,178,Tlacuilotepec,484021178,name,Tlacuilotepec
+21,179,Tlachichuca,484021179,name,Tlachichuca
+21,180,Tlahuapan,484021180,name,Tlahuapan
+21,181,Tlaltenango,484021181,name,Tlaltenango
+21,182,Tlanepantla,484021182,name,Tlanepantla
+21,183,Tlaola,484021183,name,Tlaola
+21,184,Tlapacoya,484021184,name,Tlapacoya
+21,185,Tlapanalá,484021185,name,Tlapanalá
+21,186,Tlatlauquitepec,484021186,name,Tlatlauquitepec
+21,187,Tlaxco,484021187,name,Tlaxco
+21,188,Tochimilco,484021188,name,Tochimilco
+21,189,Tochtepec,484021189,name,Tochtepec
+21,190,Totoltepec de Guerrero,484021190,name,Totoltepec de Guerrero
+21,191,Tulcingo,484021191,name,Tulcingo
+21,192,Tuzamapan de Galeana,484021192,name,Tuzamapan de Galeana
+21,193,Tzicatlacoyan,484021193,name,Tzicatlacoyan
+21,194,Venustiano Carranza,484021194,name,Venustiano Carranza
+21,195,Vicente Guerrero,484021195,name,Vicente Guerrero
+21,196,Xayacatlán de Bravo,484021196,name,Xayacatlán de Bravo
+21,197,Xicotepec,484021197,name,Xicotepec
+21,198,Xicotlán,484021198,name,Xicotlán
+21,199,Xiutetelco,484021199,name,Xiutetelco
+21,200,Xochiapulco,484021200,name,Xochiapulco
+21,201,Xochiltepec,484021201,name,Xochiltepec
+21,202,Xochitlán de Vicente Suárez,484021202,name,Xochitlán de Vicente Suárez
+21,203,Xochitlán Todos Santos,484021203,name,Xochitlán Todos Santos
+21,204,Yaonáhuac,484021204,name,Yaonáhuac
+21,205,Yehualtepec,484021205,name,Yehualtepec
+21,206,Zacapala,484021206,name,Zacapala
+21,207,Zacapoaxtla,484021207,name,Zacapoaxtla
+21,208,Zacatlán,484021208,name,Zacatlán
+21,209,Zapotitlán,484021209,name,Zapotitlán
+21,210,Zapotitlán de Méndez,484021210,name,Zapotitlán de Méndez
+21,211,Zaragoza,484021211,name,Zaragoza
+21,212,Zautla,484021212,name,Zautla
+21,213,Zihuateutla,484021213,name,Zihuateutla
+21,214,Zinacatepec,484021214,name,Zinacatepec
+21,215,Zongozotla,484021215,name,Zongozotla
+21,216,Zoquiapan,484021216,name,Zoquiapan
+21,217,Zoquitlán,484021217,name,Zoquitlán
+22,001,Amealco de Bonfil,484022001,name,Amealco de Bonfil
+22,002,Pinal de Amoles,484022002,name,Pinal de Amoles
+22,003,Arroyo Seco,484022003,name,Arroyo Seco
+22,004,Cadereyta de Montes,484022004,name,Cadereyta de Montes
+22,005,Colón,484022005,name,Colón
+22,006,Corregidora,484022006,name,Corregidora
+22,007,Ezequiel Montes,484022007,name,Ezequiel Montes
+22,008,Huimilpan,484022008,name,Huimilpan
+22,009,Jalpan de Serra,484022009,name,Jalpan de Serra
+22,010,Landa de Matamoros,484022010,name,Landa de Matamoros
+22,011,El Marqués,484022011,name,El Marqués
+22,012,Pedro Escobedo,484022012,name,Pedro Escobedo
+22,013,Peñamiller,484022013,name,Peñamiller
+22,014,Querétaro,484022014,name,Querétaro
+22,015,San Joaquín,484022015,name,San Joaquín
+22,016,San Juan del Río,484022016,name,San Juan del Río
+22,017,Tequisquiapan,484022017,name,Tequisquiapan
+22,018,Tolimán,484022018,name,Tolimán
+23,001,Cozumel,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,002,Felipe Carrillo Puerto,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,003,Isla Mujeres,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,004,Othón P. Blanco,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,005,Benito Juárez,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,006,José María Morelos,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,007,Lázaro Cárdenas,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,008,Solidaridad,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,009,Tulum,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,010,Bacalar,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+23,011,Puerto Morelos,484023001,name,"Cozumel, Felipe Carrillo Puerto, Isla Mujeres, Othón p. Blanco, Benito Juárez, José Maria Morelos, Lázaro Cardenas, Solidaridad, Tulum, Bacalar, Puerto Morelos"
+24,001,Ahualulco,484024001,name,Ahualulco
+24,002,Alaquines,484024002,name,Alaquines
+24,003,Aquismón,484024003,name,Aquismón
+24,004,Armadillo de los Infante,484024004,name,Armadillo de los Infante
+24,005,Cárdenas,484024005,name,Cárdenas
+24,006,Catorce,484024006,name,Catorce
+24,007,Cedral,484024007,name,Cedral
+24,008,Cerritos,484024008,name,Cerritos
+24,009,Cerro de San Pedro,484024009,name,Cerro de San Pedro
+24,010,Ciudad del Maíz,484024010,name,"Ciudad del Maíz, El Naranjo"
+24,011,Ciudad Fernández,484024011,name,Ciudad Fernández
+24,012,Tancanhuitz,484024012,code,Tancanhuitz de Santos
+24,013,Ciudad Valles,484024013,name,Ciudad Valles
+24,014,Coxcatlán,484024014,name,Coxcatlán
+24,015,Charcas,484024015,name,Charcas
+24,016,Ebano,484024016,name,"Ebano, Tamuín"
+24,017,Guadalcázar,484024017,name,Guadalcázar
+24,018,Huehuetlán,484024018,name,Huehuetlán
+24,019,Lagunillas,484024019,name,Lagunillas
+24,020,Matehuala,484024020,name,Matehuala
+24,021,Mexquitic de Carmona,484024021,name,Mexquitic de Carmona
+24,022,Moctezuma,484024022,name,Moctezuma
+24,023,Rayón,484024023,name,Rayón
+24,024,Rioverde,484024024,name,Rioverde
+24,025,Salinas,484024025,name,Salinas
+24,026,San Antonio,484024026,name,San Antonio
+24,027,San Ciro de Acosta,484024027,name,San Ciro de Acosta
+24,028,San Luis Potosí,484024028,name,San Luis Potosí
+24,029,San Martín Chalchicuautla,484024029,name,San Martín Chalchicuautla
+24,030,San Nicolás Tolentino,484024030,name,San Nicolás Tolentino
+24,031,Santa Catarina,484024031,name,Santa Catarina
+24,032,Santa María del Río,484024032,name,Santa María del Río
+24,033,Santo Domingo,484024033,name,Santo Domingo
+24,034,San Vicente Tancuayalab,484024034,name,San Vicente Tancuayalab
+24,035,Soledad de Graciano Sánchez,484024035,name,Soledad de Graciano Sánchez
+24,036,Tamasopo,484024036,name,Tamasopo
+24,037,Tamazunchale,484024037,name,"Tamazunchale, Matlapa"
+24,038,Tampacán,484024038,name,Tampacán
+24,039,Tampamolón Corona,484024039,name,Tampamolón Corona
+24,040,Tamuín,484024016,name,"Ebano, Tamuín"
+24,041,Tanlajás,484024040,name,Tanlajás
+24,042,Tanquián de Escobedo,484024041,name,Tanquián de Escobedo
+24,043,Tierra Nueva,484024042,name,Tierra Nueva
+24,044,Vanegas,484024043,name,Vanegas
+24,045,Venado,484024044,name,Venado
+24,046,Villa de Arriaga,484024045,name,Villa de Arriaga
+24,047,Villa de Guadalupe,484024046,name,Villa de Guadalupe
+24,048,Villa de la Paz,484024047,name,Villa de la Paz
+24,049,Villa de Ramos,484024048,name,Villa de Ramos
+24,050,Villa de Reyes,484024049,name,Villa de Reyes
+24,051,Villa Hidalgo,484024050,name,"Villa Hidalgo, Villa de Arista"
+24,052,Villa Juárez,484024051,name,Villa Juárez
+24,053,Axtla de Terrazas,484024052,name,Axtla de Terrazas
+24,054,Xilitla,484024053,name,Xilitla
+24,055,Zaragoza,484024054,name,Zaragoza
+24,056,Villa de Arista,484024050,name,"Villa Hidalgo, Villa de Arista"
+24,057,Matlapa,484024037,name,"Tamazunchale, Matlapa"
+24,058,El Naranjo,484024010,name,"Ciudad del Maíz, El Naranjo"
+25,001,Ahome,484025001,name,Ahome
+25,002,Angostura,484025002,name,Angostura
+25,003,Badiraguato,484025003,name,Badiraguato
+25,004,Concordia,484025004,name,Concordia
+25,005,Cosalá,484025005,name,Cosalá
+25,006,Culiacán,484025006,name,"Culiacán, Navolato"
+25,007,Choix,484025007,name,Choix
+25,008,Elota,484025008,name,Elota
+25,009,Escuinapa,484025009,name,Escuinapa
+25,010,El Fuerte,484025010,name,El Fuerte
+25,011,Guasave,484025011,name,Guasave
+25,012,Mazatlán,484025012,name,Mazatlán
+25,013,Mocorito,484025013,name,"Mocorito, Salvador Alvarado"
+25,014,Rosario,484025014,name,Rosario
+25,015,Salvador Alvarado,484025013,name,"Mocorito, Salvador Alvarado"
+25,016,San Ignacio,484025015,name,San Ignacio
+25,017,Sinaloa,484025016,name,Sinaloa
+25,018,Navolato,484025006,name,"Culiacán, Navolato"
+26,001,Aconchi,484026001,name,Aconchi
+26,002,Agua Prieta,484026002,name,Agua prieta
+26,003,Alamos,484026003,name,Alamos
+26,004,Altar,484026004,name,Altar
+26,005,Arivechi,484026005,name,Arivechi
+26,006,Arizpe,484026006,name,Arizpe
+26,007,Atil,484026007,name,Atil
+26,008,Bacadéhuachi,484026008,name,Bacadéhuachi
+26,009,Bacanora,484026009,name,Bacanora
+26,010,Bacerac,484026010,name,Bacerac
+26,011,Bacoachi,484026011,name,Bacoachi
+26,012,Bácum,484026012,name,Bácum
+26,013,Banámichi,484026013,name,Banámichi
+26,014,Baviácora,484026014,name,Baviácora
+26,015,Bavispe,484026015,name,Bavispe
+26,016,Benjamín Hill,484026016,name,Benjamin Hill
+26,017,Caborca,484026017,name,Caborca
+26,018,Cajeme,484026018,name,Cajeme
+26,019,Cananea,484026019,name,Cananea
+26,020,Carbó,484026020,name,Carbó
+26,021,La Colorada,484026021,name,La Colorada
+26,022,Cucurpe,484026022,name,Cucurpe
+26,023,Cumpas,484026023,name,Cumpas
+26,024,Divisaderos,484026024,name,Divisaderos
+26,025,Empalme,484026025,name,Empalme
+26,026,Etchojoa,484026026,name,"Etchojoa, Benito Juárez"
+26,027,Fronteras,484026027,name,Fronteras
+26,028,Granados,484026028,name,Granados
+26,029,Guaymas,484026029,name,"Guaymas, San Ignacio Río Muerto"
+26,030,Hermosillo,484026030,name,Hermosillo
+26,031,Huachinera,484026031,name,Huachinera
+26,032,Huásabas,484026032,name,Huásabas
+26,033,Huatabampo,484026033,name,Huatabampo
+26,034,Huépac,484026034,name,Huépac
+26,035,Imuris,484026035,name,Imuris
+26,036,Magdalena,484026036,name,Magdalena
+26,037,Mazatán,484026037,name,Mazatán
+26,038,Moctezuma,484026038,name,Moctezuma
+26,039,Naco,484026039,name,Naco
+26,040,Nácori Chico,484026040,name,Nácori Chico
+26,041,Nacozari de García,484026041,name,Nacozari de García
+26,042,Navojoa,484026042,name,Navojoa
+26,043,Nogales,484026043,name,Nogales
+26,044,Onavas,484026044,name,Onavas
+26,045,Opodepe,484026045,name,Opodepe
+26,046,Oquitoa,484026046,name,Oquitoa
+26,047,Pitiquito,484026047,name,Pitiquito
+26,048,Puerto Peñasco,484026048,name,"Puerto Peñasco, General Plutarco Elías Calles"
+26,049,Quiriego,484026049,name,Quiriego
+26,050,Rayón,484026050,name,Rayón
+26,051,Rosario,484026051,name,Rosario
+26,052,Sahuaripa,484026052,name,Sahuaripa
+26,053,San Felipe de Jesús,484026053,name,San Felipe de Jesús
+26,054,San Javier,484026054,name,San Javier
+26,055,San Luis Río Colorado,484026055,name,San Luis Río Colorado
+26,056,San Miguel de Horcasitas,484026056,name,San Miguel de Horcasitas
+26,057,San Pedro de la Cueva,484026057,name,San Pedro de la Cueva
+26,058,Santa Ana,484026058,name,Santa Ana
+26,059,Santa Cruz,484026059,name,Santa Cruz
+26,060,Sáric,484026060,name,Sáric
+26,061,Soyopa,484026061,name,Soyopa
+26,062,Suaqui Grande,484026062,name,Suaqui Grande
+26,063,Tepache,484026063,name,Tepache
+26,064,Trincheras,484026064,name,Trincheras
+26,065,Tubutama,484026065,name,Tubutama
+26,066,Ures,484026066,name,Ures
+26,067,Villa Hidalgo,484026067,name,Villa Hidalgo
+26,068,Villa Pesqueira,484026068,name,Villa Pesqueira
+26,069,Yécora,484026069,name,Yécora
+26,070,General Plutarco Elías Calles,484026048,name,"Puerto Peñasco, General Plutarco Elías Calles"
+26,071,Benito Juárez,484026026,name,"Etchojoa, Benito Juárez"
+26,072,San Ignacio Río Muerto,484026029,name,"Guaymas, San Ignacio Río Muerto"
+27,001,Balancán,484027001,name,Balancán
+27,002,Cárdenas,484027002,name,Cárdenas
+27,003,Centla,484027003,name,Centla
+27,004,Centro,484027004,name,Centro
+27,005,Comalcalco,484027005,name,Comalcalco
+27,006,Cunduacán,484027006,name,Cunduacán
+27,007,Emiliano Zapata,484027007,name,Emiliano Zapata
+27,008,Huimanguillo,484027008,name,Huimanguillo
+27,009,Jalapa,484027009,name,Jalapa
+27,010,Jalpa de Méndez,484027010,name,Jalpa de Méndez
+27,011,Jonuta,484027011,name,Jonuta
+27,012,Macuspana,484027012,name,Macuspana
+27,013,Nacajuca,484027013,name,Nacajuca
+27,014,Paraíso,484027014,name,Paraíso
+27,015,Tacotalpa,484027015,name,Tacotalpa
+27,016,Teapa,484027016,name,Teapa
+27,017,Tenosique,484027017,name,Tenosique
+28,001,Abasolo,484028001,name,Abasolo
+28,002,Aldama,484028002,name,Aldama
+28,003,Altamira,484028003,name,Altamira
+28,004,Antiguo Morelos,484028004,name,Antiguo Morelos
+28,005,Burgos,484028005,name,Burgos
+28,006,Bustamante,484028006,name,Bustamante
+28,007,Camargo,484028007,name,Camargo
+28,008,Casas,484028008,name,Casas
+28,009,Ciudad Madero,484028009,name,Ciudad Madero
+28,010,Cruillas,484028010,name,Cruillas
+28,011,Gómez Farías,484028011,name,Gómez Farías
+28,012,González,484028012,name,González
+28,013,Güémez,484028013,name,Güémez
+28,014,Guerrero,484028014,name,Guerrero
+28,015,Gustavo Díaz Ordaz,484028015,name,"Gustavo Díaz Ordaz, Reynosa, Río Bravo"
+28,016,Hidalgo,484028016,name,Hidalgo
+28,017,Jaumave,484028017,name,Jaumave
+28,018,Jiménez,484028018,name,Jiménez
+28,019,Llera,484028019,name,Llera
+28,020,Mainero,484028020,name,Mainero
+28,021,El Mante,484028021,name,El Mante
+28,022,Matamoros,484028022,name,Matamoros
+28,023,Méndez,484028023,name,Méndez
+28,024,Mier,484028024,name,Mier
+28,025,Miguel Alemán,484028025,name,Miguel Alemán
+28,026,Miquihuana,484028026,name,Miquihuana
+28,027,Nuevo Laredo,484028027,name,Nuevo Laredo
+28,028,Nuevo Morelos,484028028,name,Nuevo Morelos
+28,029,Ocampo,484028029,name,Ocampo
+28,030,Padilla,484028030,name,Padilla
+28,031,Palmillas,484028031,name,Palmillas
+28,032,Reynosa,484028015,name,"Gustavo Díaz Ordaz, Reynosa, Río Bravo"
+28,033,Río Bravo,484028015,name,"Gustavo Díaz Ordaz, Reynosa, Río Bravo"
+28,034,San Carlos,484028032,name,San Carlos
+28,035,San Fernando,484028033,name,San Fernando
+28,036,San Nicolás,484028034,name,San Nicolás
+28,037,Soto la Marina,484028035,name,Soto la Marina
+28,038,Tampico,484028036,name,Tampico
+28,039,Tula,484028037,name,Tula
+28,040,Valle Hermoso,484028038,name,Valle Hermoso
+28,041,Victoria,484028039,name,Victoria
+28,042,Villagrán,484028040,name,Villagrán
+28,043,Xicoténcatl,484028041,name,Xicoténcatl
+29,001,Amaxac de Guerrero,484029001,name,Amaxac de Guerrero
+29,002,Apetatitlán de Antonio Carvajal,484029002,name,Apetatitlán de Antonio Carvajal
+29,003,Atlangatepec,484029003,name,Atlangatepec
+29,004,Atltzayanca | Altzayanca,484029004,name,Altzayanca
+29,005,Apizaco,484029005,name,Apizaco
+29,006,Calpulalpan,484029006,name,Calpulalpan
+29,007,El Carmen Tequexquitla,484029007,name,El Carmen Tequexquitla
+29,008,Cuapiaxtla,484029008,name,Cuapiaxtla
+29,009,Cuaxomulco,484029009,name,Cuaxomulco
+29,010,Chiautempan,484029010,name,"Chiautempan, Tepeyanco, La Magdalena Tlaltelulco, San Francisco Tetlanohcan, San Juan Huactzinco, Santa Isabel Xiloxoxtla"
+29,011,Muñoz de Domingo Arenas,484029011,name,Muñoz de Domingo Arenas
+29,012,Españita,484029012,name,Españita
+29,013,Huamantla,484029013,name,Huamantla
+29,014,Hueyotlipan,484029014,name,Hueyotlipan
+29,015,Ixtacuixtla de Mariano Matamoros,484029015,name,"Ixtacuixtla de Mariano Matamoros, Santa Ana Nopalucan"
+29,016,Ixtenco,484029016,name,Ixtenco
+29,017,Mazatecochco de José María Morelos,484029017,name,Mazatecochco de José María Morelos
+29,018,Contla de Juan Cuamatzi,484029018,name,Contla de Juan Cuamatzi
+29,019,Tepetitla de Lardizábal,484029019,name,Tepetitla de Lardizábal
+29,020,Sanctórum de Lázaro Cárdenas,484029020,name,"Sanctórum de Lázaro Cárdenas, Benito Juárez"
+29,021,Nanacamilpa de Mariano Arista,484029021,name,Nanacamilpa de Mariano Arista
+29,022,Acuamanala de Miguel Hidalgo,484029022,name,"Acuamanala de Miguel Hidalgo, Santa Cruz Quilehtla"
+29,023,Natívitas,484029023,name,"Nativitas, Santa Apolonia Teacalco"
+29,024,Panotla,484029024,name,Panotla
+29,025,San Pablo del Monte,484029025,name,San Pablo del Monte
+29,026,Santa Cruz Tlaxcala,484029026,name,Santa Cruz Tlaxcala
+29,027,Tenancingo,484029027,name,Tenancingo
+29,028,Teolocholco,484029028,name,Teolocholco
+29,029,Tepeyanco,484029010,name,"Chiautempan, Tepeyanco, La Magdalena Tlaltelulco, San Francisco Tetlanohcan, San Juan Huactzinco, Santa Isabel Xiloxoxtla"
+29,030,Terrenate,484029029,name,"Terrenate, Emiliano Zapata, Lázaro Cárdenas"
+29,031,Tetla de la Solidaridad,484029030,name,Tetla de la Solidaridad
+29,032,Tetlatlahuca,484029031,name,"Tetlatlahuca, San Damián Texóloc, San Jerónimo Zacualpan"
+29,033,Tlaxcala,484029032,name,Tlaxcala
+29,034,Tlaxco,484029033,name,Tlaxco
+29,035,Tocatlán,484029034,name,Tocatlán
+29,036,Totolac,484029035,name,Totolac
+29,037,Ziltlaltépec de Trinidad Sánchez Santos | Zitlaltepec de Trinidad Sánchez Santos,484029036,name,Ziltlaltépec de Trinidad Sánchez Santos
+29,038,Tzompantepec,484029037,name,"Tzompantepec, San José Teacalco"
+29,039,Xaloztoc,484029038,name,Xaloztoc
+29,040,Xaltocan,484029039,name,"Xaltocan, San Lucas Tecopilco"
+29,041,Papalotla de Xicohténcatl,484029040,name,Papalotla de Xicohténcatl
+29,042,Xicohtzinco,484029041,name,Xicohtzinco
+29,043,Yauhquemehcan | Yauhquemecan,484029042,name,Yauhquemecan
+29,044,Zacatelco,484029043,name,"Zacatelco, San Lorenzo Axocomanitla, Santa Catarina Ayometla"
+29,045,Benito Juárez,484029020,name,"Sanctórum de Lázaro Cárdenas, Benito Juárez"
+29,046,Emiliano Zapata,484029029,name,"Terrenate, Emiliano Zapata, Lázaro Cárdenas"
+29,047,Lázaro Cárdenas,484029029,name,"Terrenate, Emiliano Zapata, Lázaro Cárdenas"
+29,048,La Magdalena Tlaltelulco,484029010,name,"Chiautempan, Tepeyanco, La Magdalena Tlaltelulco, San Francisco Tetlanohcan, San Juan Huactzinco, Santa Isabel Xiloxoxtla"
+29,049,San Damián Texóloc | San Damián Texoloc,484029031,name,"Tetlatlahuca, San Damián Texóloc, San Jerónimo Zacualpan"
+29,050,San Francisco Tetlanohcan,484029010,name,"Chiautempan, Tepeyanco, La Magdalena Tlaltelulco, San Francisco Tetlanohcan, San Juan Huactzinco, Santa Isabel Xiloxoxtla"
+29,051,San Jerónimo Zacualpan,484029031,name,"Tetlatlahuca, San Damián Texóloc, San Jerónimo Zacualpan"
+29,052,San José Teacalco,484029037,name,"Tzompantepec, San José Teacalco"
+29,053,San Juan Huactzinco,484029010,name,"Chiautempan, Tepeyanco, La Magdalena Tlaltelulco, San Francisco Tetlanohcan, San Juan Huactzinco, Santa Isabel Xiloxoxtla"
+29,054,San Lorenzo Axocomanitla,484029043,name,"Zacatelco, San Lorenzo Axocomanitla, Santa Catarina Ayometla"
+29,055,San Lucas Tecopilco,484029039,name,"Xaltocan, San Lucas Tecopilco"
+29,056,Santa Ana Nopalucan,484029015,name,"Ixtacuixtla de Mariano Matamoros, Santa Ana Nopalucan"
+29,057,Santa Apolonia Teacalco,484029023,name,"Nativitas, Santa Apolonia Teacalco"
+29,058,Santa Catarina Ayometla,484029043,name,"Zacatelco, San Lorenzo Axocomanitla, Santa Catarina Ayometla"
+29,059,Santa Cruz Quilehtla,484029022,name,"Acuamanala de Miguel Hidalgo, Santa Cruz Quilehtla"
+29,060,Santa Isabel Xiloxoxtla,484029010,name,"Chiautempan, Tepeyanco, La Magdalena Tlaltelulco, San Francisco Tetlanohcan, San Juan Huactzinco, Santa Isabel Xiloxoxtla"
+30,001,Acajete,484030001,name,Acajete
+30,002,Acatlán,484030002,name,Acatlán
+30,003,Acayucan,484030003,name,Acayucan
+30,004,Actopan,484030004,name,Actopan
+30,005,Acula,484030005,name,Acula
+30,006,Acultzingo,484030006,name,Acultzingo
+30,007,Camarón de Tejeda,484030007,name,Camarón de Tejeda
+30,008,Alpatláhuac,484030008,name,Alpatláhuac
+30,009,Alto Lucero de Gutiérrez Barrios,484030009,name,Alto Lucero de Gutiérrez Barrios
+30,010,Altotonga,484030010,name,Altotonga
+30,011,Alvarado,484030011,name,Alvarado
+30,012,Amatitlán,484030012,name,Amatitlán
+30,013,Naranjos Amatlán,484030013,name,Naranjos Amatlán
+30,014,Amatlán de los Reyes,484030014,name,Amatlán de los Reyes
+30,015,Angel R. Cabada,484030015,name,Angel R. Cabada
+30,016,La Antigua,484030016,name,La Antigua
+30,017,Apazapan,484030017,name,Apazapan
+30,018,Aquila,484030018,name,Aquila
+30,019,Astacinga,484030019,name,Astacinga
+30,020,Atlahuilco,484030020,name,Atlahuilco
+30,021,Atoyac,484030021,name,Atoyac
+30,022,Atzacan,484030022,name,Atzacan
+30,023,Atzalan,484030023,name,Atzalan
+30,024,Tlaltetela,484030024,name,Tlaltetela
+30,025,Ayahualulco,484030025,name,Ayahualulco
+30,026,Banderilla,484030026,name,Banderilla
+30,027,Benito Juárez,484030027,name,Benito Juárez
+30,028,Boca del Río,484030028,name,Boca del Río
+30,029,Calcahualco,484030029,name,Calcahualco
+30,030,Camerino Z. Mendoza,484030030,name,Camerino Z. Mendoza
+30,031,Carrillo Puerto,484030031,name,Carrillo Puerto
+30,032,Catemaco,484030032,name,Catemaco
+30,033,Cazones de Herrera | Cazones,484030033,name,Cazones
+30,034,Cerro Azul,484030034,name,"Cerro azul, Tepetzintla"
+30,035,Citlaltépetl,484030035,name,Citlaltépetl
+30,036,Coacoatzintla,484030036,name,Coacoatzintla
+30,037,Coahuitlán,484030037,name,Coahuitlán
+30,038,Coatepec,484030038,name,Coatepec
+30,039,Coatzacoalcos,484030039,name,"Coatzacoalcos, Agua Dulce"
+30,040,Coatzintla,484030040,name,Coatzintla
+30,041,Coetzala,484030041,name,Coetzala
+30,042,Colipa,484030042,name,Colipa
+30,043,Comapa,484030043,name,Comapa
+30,044,Córdoba,484030044,name,Córdoba
+30,045,Cosamaloapan de Carpio,484030045,name,"Cosamaloapan de Carpio, Tres Valles, Carlos A. Carrillo"
+30,046,Cosautlán de Carvajal,484030046,name,Cosautlán de Carvajal
+30,047,Coscomatepec,484030047,name,Coscomatepec
+30,048,Cosoleacaque,484030048,name,Cosoleacaque
+30,049,Cotaxtla,484030049,name,Cotaxtla
+30,050,Coxquihui,484030050,name,Coxquihui
+30,051,Coyutla,484030051,name,Coyutla
+30,052,Cuichapa,484030052,name,Cuichapa
+30,053,Cuitláhuac,484030053,name,Cuitláhuac
+30,054,Chacaltianguis,484030054,name,Chacaltianguis
+30,055,Chalma,484030055,name,Chalma
+30,056,Chiconamel,484030056,name,Chiconamel
+30,057,Chiconquiaco,484030057,name,Chiconquiaco
+30,058,Chicontepec,484030058,name,Chicontepec
+30,059,Chinameca,484030059,name,Chinameca
+30,060,Chinampa de Gorostiza,484030060,name,Chinampa de Gorostiza
+30,061,Las Choapas,484030061,name,"Las Choapas, Hidalgotitlán, Jesus Carranza, Minatitlan, Uxpanapa"
+30,062,Chocamán,484030062,name,Chocamán
+30,063,Chontla,484030063,name,Chontla
+30,064,Chumatlán,484030064,name,Chumatlán
+30,065,Emiliano Zapata,484030065,name,Emiliano Zapata
+30,066,Espinal,484030066,name,Espinal
+30,067,Filomeno Mata,484030067,name,Filomeno Mata
+30,068,Fortín,484030068,name,Fortin
+30,069,Gutiérrez Zamora,484030069,name,Gutiérrez Zamora
+30,070,Hidalgotitlán,484030061,name,"Las Choapas, Hidalgotitlán, Jesus Carranza, Minatitlan, Uxpanapa"
+30,071,Huatusco,484030070,name,Huatusco
+30,072,Huayacocotla,484030071,name,Huayacocotla
+30,073,Hueyapan de Ocampo,484030072,name,Hueyapan de Ocampo
+30,074,Huiloapan de Cuauhtémoc | Huiloapan,484030073,name,Huiloapan de Cuauhtémoc
+30,075,Ignacio de la Llave,484030074,name,Ignacio de la Llave
+30,076,Ilamatlán,484030075,name,Ilamatlán
+30,077,Isla,484030076,name,"Isla, Jose Azueta"
+30,078,Ixcatepec,484030077,name,Ixcatepec
+30,079,Ixhuacán de los Reyes,484030078,name,Ixhuacán de los Reyes
+30,080,Ixhuatlán del Café,484030079,name,Ixhuatlán del Café
+30,081,Ixhuatlancillo,484030080,name,Ixhuatlancillo
+30,082,Ixhuatlán del Sureste,484030081,name,"Ixhuatlán del Sureste, Nanchital de Lázaro Cárdenas del Rio"
+30,083,Ixhuatlán de Madero,484030082,name,Ixhuatlán de Madero
+30,084,Ixmatlahuacan,484030083,name,Ixmatlahuacan
+30,085,Ixtaczoquitlán,484030084,name,Ixtaczoquitlán
+30,086,Jalacingo,484030085,name,Jalacingo
+30,087,Xalapa,484030086,name,Xalapa
+30,088,Jalcomulco,484030087,name,Jalcomulco
+30,089,Jáltipan,484030088,name,Jáltipan
+30,090,Jamapa,484030089,name,Jamapa
+30,091,Jesús Carranza,484030061,name,"Las Choapas, Hidalgotitlán, Jesus Carranza, Minatitlan, Uxpanapa"
+30,092,Xico,484030090,name,Xico
+30,093,Jilotepec,484030091,name,Jilotepec
+30,094,Juan Rodríguez Clara,484030092,name,"Juan Rodríguez Clara, San Juan Evangelista"
+30,095,Juchique de Ferrer,484030093,name,Juchique de Ferrer
+30,096,Landero y Coss,484030094,name,Landero y Coss
+30,097,Lerdo de Tejada,484030095,name,Lerdo de Tejada
+30,098,Magdalena,484030096,name,Magdalena
+30,099,Maltrata,484030097,name,Maltrata
+30,100,Manlio Fabio Altamirano,484030098,name,Manlio Fabio Altamirano
+30,101,Mariano Escobedo,484030099,name,Mariano Escobedo
+30,102,Martínez de la Torre,484030100,name,"Martínez de la Torre, San Rafael"
+30,103,Mecatlán,484030101,name,Mecatlán
+30,104,Mecayapan,484030102,name,"Mecayapan, Soteapan, Tatahuicapan de Juárez"
+30,105,Medellín | Medellín de Bravo,484030103,name,Medellín
+30,106,Miahuatlán,484030104,name,Miahuatlán
+30,107,Las Minas,484030105,name,Las Minas
+30,108,Minatitlán,484030061,name,"Las Choapas, Hidalgotitlán, Jesus Carranza, Minatitlan, Uxpanapa"
+30,109,Misantla,484030106,name,Misantla
+30,110,Mixtla de Altamirano,484030107,name,Mixtla de Altamirano
+30,111,Moloacán,484030108,name,Moloacán
+30,112,Naolinco,484030109,name,Naolinco
+30,113,Naranjal,484030110,name,Naranjal
+30,114,Nautla,484030111,name,Nautla
+30,115,Nogales,484030112,name,Nogales
+30,116,Oluta,484030113,name,Oluta
+30,117,Omealca,484030114,name,Omealca
+30,118,Orizaba,484030115,name,Orizaba
+30,119,Otatitlán,484030116,name,Otatitlán
+30,120,Oteapan,484030117,name,Oteapan
+30,121,Ozuluama de Mascareñas,484030118,name,Ozuluama de Mascareñas
+30,122,Pajapan,484030119,name,Pajapan
+30,123,Pánuco,484030120,name,Pánuco
+30,124,Papantla,484030121,name,Papantla
+30,125,Paso del Macho,484030122,name,Paso del Macho
+30,126,Paso de Ovejas,484030123,name,Paso de Ovejas
+30,127,La Perla,484030124,name,La Perla
+30,128,Perote,484030125,name,Perote
+30,129,Platón Sánchez,484030126,name,Platón Sánchez
+30,130,Playa Vicente,484030127,name,"Playa Vicente, Santiago Sochiapan"
+30,131,Poza Rica de Hidalgo,484030128,name,Poza Rica de Hidalgo
+30,132,Las Vigas de Ramírez,484030129,name,Las Vigas de Ramírez
+30,133,Pueblo Viejo,484030130,name,Pueblo Viejo
+30,134,Puente Nacional,484030131,name,Puente Nacional
+30,135,Rafael Delgado,484030132,name,Rafael Delgado
+30,136,Rafael Lucio,484030133,name,Rafael lucio
+30,137,Los Reyes,484030134,name,Los Reyes
+30,138,Río Blanco,484030135,name,Río Blanco
+30,139,Saltabarranca,484030136,name,Saltabarranca
+30,140,San Andrés Tenejapan,484030137,name,San Andrés Tenejapan
+30,141,San Andrés Tuxtla,484030138,name,San Andrés Tuxtla
+30,142,San Juan Evangelista,484030092,name,"Juan Rodríguez Clara, San Juan Evangelista"
+30,143,Santiago Tuxtla,484030139,name,Santiago Tuxtla
+30,144,Sayula de Alemán,484030140,name,Sayula de Alemán
+30,145,Soconusco,484030141,name,Soconusco
+30,146,Sochiapa,484030142,name,Sochiapa
+30,147,Soledad Atzompa,484030143,name,Soledad Atzompa
+30,148,Soledad de Doblado,484030144,name,Soledad de Doblado
+30,149,Soteapan,484030102,name,"Mecayapan, Soteapan, Tatahuicapan de Juárez"
+30,150,Tamalín,484030145,name,Tamalín
+30,151,Tamiahua,484030146,name,Tamiahua
+30,152,Tampico Alto,484030147,name,Tampico Alto
+30,153,Tancoco,484030148,name,Tancoco
+30,154,Tantima,484030149,name,Tantima
+30,155,Tantoyuca,484030150,name,Tantoyuca
+30,156,Tatatila,484030151,name,Tatatila
+30,157,Castillo de Teayo,484030152,name,Castillo de Teayo
+30,158,Tecolutla,484030153,name,Tecolutla
+30,159,Tehuipango,484030154,name,Tehuipango
+30,160,Álamo Temapache | Temapache,484030155,name,Álamo Temapache
+30,161,Tempoal,484030156,name,"Tempoal, El Higo"
+30,162,Tenampa,484030157,name,Tenampa
+30,163,Tenochtitlán,484030158,name,Tenochtitlán
+30,164,Teocelo,484030159,name,Teocelo
+30,165,Tepatlaxco,484030160,name,Tepatlaxco
+30,166,Tepetlán,484030161,name,Tepetlán
+30,167,Tepetzintla,484030034,name,"Cerro azul, Tepetzintla"
+30,168,Tequila,484030162,name,Tequila
+30,169,José Azueta,484030076,name,"Isla, Jose Azueta"
+30,170,Texcatepec,484030163,name,Texcatepec
+30,171,Texhuacán,484030164,name,Texhuacán
+30,172,Texistepec,484030165,name,Texistepec
+30,173,Tezonapa,484030166,name,"Tezonapa, Zongolica"
+30,174,Tierra Blanca,484030167,name,Tierra Blanca
+30,175,Tihuatlán,484030168,name,Tihuatlán
+30,176,Tlacojalpan,484030169,name,Tlacojalpan
+30,177,Tlacolulan,484030170,name,Tlacolulan
+30,178,Tlacotalpan,484030171,name,Tlacotalpan
+30,179,Tlacotepec de Mejía,484030172,name,Tlacotepec de Mejía
+30,180,Tlachichilco,484030173,name,Tlachichilco
+30,181,Tlalixcoyan,484030174,name,Tlalixcoyan
+30,182,Tlalnelhuayocan,484030175,name,Tlalnelhuayocan
+30,183,Tlapacoyan,484030176,name,Tlapacoyan
+30,184,Tlaquilpa,484030177,name,Tlaquilpa
+30,185,Tlilapan,484030178,name,Tlilapan
+30,186,Tomatlán,484030179,name,Tomatlán
+30,187,Tonayán,484030180,name,Tonayán
+30,188,Totutla,484030181,name,Totutla
+30,189,Tuxpan | Túxpam,484030182,name,Tuxpam
+30,190,Tuxtilla,484030183,name,Tuxtilla
+30,191,Ursulo Galván,484030184,name,Ursulo Galván
+30,192,Vega de Alatorre,484030185,name,Vega de Alatorre
+30,193,Veracruz,484030186,name,Veracruz
+30,194,Villa Aldama,484030187,name,Villa Aldama
+30,195,Xoxocotla,484030188,name,Xoxocotla
+30,196,Yanga,484030189,name,Yanga
+30,197,Yecuatla,484030190,name,Yecuatla
+30,198,Zacualpan,484030191,name,Zacualpan
+30,199,Zaragoza,484030192,name,Zaragoza
+30,200,Zentla,484030193,name,Zentla
+30,201,Zongolica,484030166,name,"Tezonapa, Zongolica"
+30,202,Zontecomatlán de López y Fuentes,484030194,name,Zontecomatlan de Lopez y Fuentes
+30,203,Zozocolco de Hidalgo,484030195,name,Zozocolco de Hidalgo
+30,204,Agua Dulce,484030039,name,"Coatzacoalcos, Agua Dulce"
+30,205,El Higo,484030156,name,"Tempoal, El Higo"
+30,206,Nanchital de Lázaro Cárdenas del Río,484030081,name,"Ixhuatlán del Sureste, Nanchital de Lázaro Cárdenas del Rio"
+30,207,Tres Valles,484030045,name,"Cosamaloapan de Carpio, Tres Valles, Carlos A. Carrillo"
+30,208,Carlos A. Carrillo,484030045,name,"Cosamaloapan de Carpio, Tres Valles, Carlos A. Carrillo"
+30,209,Tatahuicapan de Juárez,484030102,name,"Mecayapan, Soteapan, Tatahuicapan de Juárez"
+30,210,Uxpanapa,484030061,name,"Las Choapas, Hidalgotitlán, Jesus Carranza, Minatitlan, Uxpanapa"
+30,211,San Rafael,484030100,name,"Martínez de la Torre, San Rafael"
+30,212,Santiago Sochiapan,484030127,name,"Playa Vicente, Santiago Sochiapan"
+31,001,Abalá,484031001,name,Abalá
+31,002,Acanceh,484031002,name,Acanceh
+31,003,Akil,484031003,name,Akil
+31,004,Baca,484031004,name,Baca
+31,005,Bokobá,484031005,name,Bokobá
+31,006,Buctzotz,484031006,name,Buctzotz
+31,007,Cacalchén,484031007,name,Cacalchén
+31,008,Calotmul,484031008,name,Calotmul
+31,009,Cansahcab,484031009,name,Cansahcab
+31,010,Cantamayec,484031010,name,Cantamayec
+31,011,Celestún,484031011,name,Celestún
+31,012,Cenotillo,484031012,name,Cenotillo
+31,013,Conkal,484031013,name,Conkal
+31,014,Cuncunul,484031014,name,Cuncunul
+31,015,Cuzamá,484031015,name,Cuzamá
+31,016,Chacsinkín,484031016,name,Chacsinkin
+31,017,Chankom,484031017,name,Chankom
+31,018,Chapab,484031018,name,Chapab
+31,019,Chemax,484031019,name,Chemax
+31,020,Chicxulub Pueblo,484031020,name,Chicxulub Pueblo
+31,021,Chichimilá,484031021,name,Chichimilá
+31,022,Chikindzonot,484031022,name,Chikindzonot
+31,023,Chocholá,484031023,name,Chocholá
+31,024,Chumayel,484031024,name,Chumayel
+31,025,Dzán,484031025,name,Dzán
+31,026,Dzemul,484031026,name,Dzemul
+31,027,Dzidzantún,484031027,name,Dzidzantún
+31,028,Dzilam de Bravo,484031028,name,Dzilam de Bravo
+31,029,Dzilam González,484031029,name,Dzilam González
+31,030,Dzitás,484031030,name,Dzitás
+31,031,Dzoncauich,484031031,name,Dzoncauich
+31,032,Espita,484031032,name,Espita
+31,033,Halachó,484031033,name,Halachó
+31,034,Hocabá,484031034,name,Hocabá
+31,035,Hoctún,484031035,name,Hoctún
+31,036,Homún,484031036,name,Homún
+31,037,Huhí,484031037,name,Huhí
+31,038,Hunucmá,484031038,name,Hunucmá
+31,039,Ixil,484031039,name,Ixil
+31,040,Izamal,484031040,name,Izamal
+31,041,Kanasín,484031041,name,Kanasín
+31,042,Kantunil,484031042,name,Kantunil
+31,043,Kaua,484031043,name,Kaua
+31,044,Kinchil,484031044,name,Kinchil
+31,045,Kopomá,484031045,name,Kopomá
+31,046,Mama,484031046,name,Mama
+31,047,Maní,484031047,name,Maní
+31,048,Maxcanú,484031048,name,Maxcanú
+31,049,Mayapán,484031049,name,Mayapán
+31,050,Mérida,484031050,name,Mérida
+31,051,Mocochá,484031051,name,Mocochá
+31,052,Motul,484031052,name,Motul
+31,053,Muna,484031053,name,Muna
+31,054,Muxupip,484031054,name,Muxupip
+31,055,Opichén,484031055,name,Opichén
+31,056,Oxkutzcab,484031056,name,Oxkutzcab
+31,057,Panabá,484031057,name,Panabá
+31,058,Peto,484031058,name,Peto
+31,059,Progreso,484031059,name,Progreso
+31,060,Quintana Roo,484031060,name,Quintana Roo
+31,061,Río Lagartos,484031061,name,Río Lagartos
+31,062,Sacalum,484031062,name,Sacalum
+31,063,Samahil,484031063,name,Samahil
+31,064,Sanahcat,484031064,name,Sanahcat
+31,065,San Felipe,484031065,name,San Felipe
+31,066,Santa Elena,484031066,name,Santa Elena
+31,067,Seyé,484031067,name,Seyé
+31,068,Sinanché,484031068,name,Sinanché
+31,069,Sotuta,484031069,name,Sotuta
+31,070,Sucilá,484031070,name,Sucilá
+31,071,Sudzal,484031071,name,Sudzal
+31,072,Suma,484031072,name,Suma
+31,073,Tahdziú,484031073,name,Tahdziú
+31,074,Tahmek,484031074,name,Tahmek
+31,075,Teabo,484031075,name,Teabo
+31,076,Tecoh,484031076,name,Tecoh
+31,077,Tekal de Venegas,484031077,name,Tekal de Venegas
+31,078,Tekantó,484031078,name,Tekantó
+31,079,Tekax,484031079,name,Tekax
+31,080,Tekit,484031080,name,Tekit
+31,081,Tekom,484031081,name,Tekom
+31,082,Telchac Pueblo,484031082,name,Telchac Pueblo
+31,083,Telchac Puerto,484031083,name,Telchac Puerto
+31,084,Temax,484031084,name,Temax
+31,085,Temozón,484031085,name,Temozón
+31,086,Tepakán,484031086,name,Tepakán
+31,087,Tetiz,484031087,name,Tetiz
+31,088,Teya,484031088,name,Teya
+31,089,Ticul,484031089,name,Ticul
+31,090,Timucuy,484031090,name,Timucuy
+31,091,Tinum,484031091,name,Tinum
+31,092,Tixcacalcupul,484031092,name,Tixcacalcupul
+31,093,Tixkokob,484031093,name,Tixkokob
+31,094,Tixmehuac,484031094,name,Tixmehuac
+31,095,Tixpéhual,484031095,name,Tixpéhual
+31,096,Tizimín,484031096,name,Tizimin
+31,097,Tunkás,484031097,name,Tunkás
+31,098,Tzucacab,484031098,name,Tzucacab
+31,099,Uayma,484031099,name,Uayma
+31,100,Ucú,484031100,name,Ucú
+31,101,Umán,484031101,name,Umán
+31,102,Valladolid,484031102,name,Valladolid
+31,103,Xocchel,484031103,name,Xocchel
+31,104,Yaxcabá,484031104,name,Yaxcabá
+31,105,Yaxkukul,484031105,name,Yaxkukul
+31,106,Yobaín,484031106,name,Yobain
+32,001,Apozol,484032001,name,Apozol
+32,002,Apulco,484032002,name,Apulco
+32,003,Atolinga,484032003,name,Atolinga
+32,004,Benito Juárez,484032004,name,"Benito Juárez, Teúl de González Ortega, Santa María de la Paz"
+32,005,Calera,484032005,name,"Calera, General Enrique Estrada"
+32,006,Cañitas de Felipe Pescador,484032006,name,Cañitas de Felipe Pescador
+32,007,Concepción del Oro,484032007,name,"Concepción del Oro, El Salvador"
+32,008,Cuauhtémoc,484032008,name,Cuauhtémoc
+32,009,Chalchihuites,484032009,name,Chalchihuites
+32,010,Fresnillo,484032010,name,Fresnillo
+32,011,Trinidad García de la Cadena,484032011,name,Trinidad García de la Cadena
+32,012,Genaro Codina,484032012,name,Genaro codina
+32,013,General Enrique Estrada,484032005,name,"Calera, General Enrique Estrada"
+32,014,General Francisco R. Murguía,484032013,name,General Francisco R. Murguía
+32,015,El Plateado de Joaquín Amaro,484032014,name,El Plateado de Joaquín Amaro
+32,016,General Pánfilo Natera,484032015,name,General Pánfilo Natera
+32,017,Guadalupe,484032016,name,"Guadalupe, Trancoso"
+32,018,Huanusco,484032017,name,Huanusco
+32,019,Jalpa,484032018,name,Jalpa
+32,020,Jerez,484032019,name,Jerez
+32,021,Jiménez del Teul,484032020,name,Jiménez del Teul
+32,022,Juan Aldama,484032021,name,Juan aldama
+32,023,Juchipila,484032022,name,Juchipila
+32,024,Loreto,484032023,name,Loreto
+32,025,Luis Moya,484032024,name,Luis Moya
+32,026,Mazapil,484032025,name,Mazapil
+32,027,Melchor Ocampo,484032026,name,Melchor Ocampo
+32,028,Mezquital del Oro,484032027,name,Mezquital del Oro
+32,029,Miguel Auza,484032028,name,Miguel Auza
+32,030,Momax,484032029,name,Momax
+32,031,Monte Escobedo,484032030,name,Monte Escobedo
+32,032,Morelos,484032031,name,Morelos
+32,033,Moyahua de Estrada,484032032,name,Moyahua de Estrada
+32,034,Nochistlán de Mejía,484032033,name,Nochistlán de Mejía
+32,035,Noria de Ángeles,484032034,name,Noria de Ángeles
+32,036,Ojocaliente,484032035,name,Ojocaliente
+32,037,Pánuco,484032036,name,Pánuco
+32,038,Pinos,484032037,name,Pinos
+32,039,Río Grande,484032038,name,Río Grande
+32,040,Sain Alto,484032039,name,Sain Alto
+32,041,El Salvador,484032007,name,"Concepción del Oro, El Salvador"
+32,042,Sombrerete,484032040,name,Sombrerete
+32,043,Susticacán,484032041,name,Susticacán
+32,044,Tabasco,484032042,name,Tabasco
+32,045,Tepechitlán,484032043,name,Tepechitlán
+32,046,Tepetongo,484032044,name,Tepetongo
+32,047,Teúl de González Ortega | Teul de González Ortega,484032004,name,"Benito Juárez, Teúl de González Ortega, Santa María de la Paz"
+32,048,Tlaltenango de Sánchez Román,484032045,name,Tlaltenango de Sánchez Román
+32,049,Valparaíso,484032046,name,Valparaiso
+32,050,Vetagrande,484032047,name,Vetagrande
+32,051,Villa de Cos,484032048,name,Villa de Cos
+32,052,Villa García,484032049,name,Villa Garcia
+32,053,Villa González Ortega,484032050,name,Villa González Ortega
+32,054,Villa Hidalgo,484032051,name,Villa Hidalgo
+32,055,Villanueva,484032052,name,Villanueva
+32,056,Zacatecas,484032053,name,Zacatecas
+32,057,Trancoso,484032016,name,"Guadalupe, Trancoso"
+32,058,Santa María de la Paz,484032004,name,"Benito Juárez, Teúl de González Ortega, Santa María de la Paz"
