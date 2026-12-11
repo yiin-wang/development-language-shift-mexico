@@ -8,11 +8,11 @@ Yiin Wang · PhD student in Linguistics, University of Chicago · R, census data
 
 ## The question
 
-Cross-country studies find that richer places have more endangered languages (Amano et al., 2014; Bromham et al., 2022). But rich and poor places differ in many fixed ways, so a cross-sectional correlation cannot show what happens to a language **when a place gets richer**. This project follows 2,322 Mexican municipal units over twenty years and asks:
+Global studies find that languages are more endangered where economic development is higher: in places with higher GDP per capita (Amano et al., 2014) and with denser roads and more schooling (Bromham et al., 2022). But rich and poor places differ in many fixed ways, so a cross-sectional correlation cannot show what happens to a language **when a place gets richer**. This project follows 2,322 Mexican municipal units over twenty years and asks:
 
 1. When living standards rise in a municipality, does Indigenous-language use fall?
 2. Is that decline **loss** (people stop speaking the language) or **additive bilingualism** (people add Spanish)?
-3. Does it show up first in **children**, the next generation of speakers?
+3. Does it also weaken **transmission** from parents to children?
 
 ## Key findings
 
@@ -26,13 +26,13 @@ Cross-country studies find that richer places have more endangered languages (Am
 
 **3. In majority-Indigenous places, the loss comes from bilinguals.** The bilingual share falls by 2.78 pp per 10 points, while the monolingual share *rises*. This fits bilingualism as a transitional stage on the way to shift (Kandler et al., 2010). The monolingual increase is a puzzle; a likely explanation is that young bilinguals migrate out while their remittances raise household assets at home (see *Limitations*).
 
-**4. Children are hit hardest.** In the same municipalities, a 10-point rise in living standards goes with a **3.48 pp** lower share of children (aged 5–14, with an Indigenous-speaking parent) who speak the language, about **2.6 times** the decline in the whole population (−1.36 pp). In a child-level model that controls for parents' schooling and whether both parents speak the language, the estimate is −2.61 pp.
+**4. Transmission to children weakens too.** Among children aged 5–14 with an Indigenous-speaking parent, a 10-point rise in local living standards goes with a **3.48 pp** lower share who speak the language (mean: 53%). A child-level model that controls for parents' schooling and whether both parents speak the language gives −2.61 pp. So development is associated not only with fewer speakers overall but with weaker continuity *inside* Indigenous-speaking families, the earliest signal of future loss.
 
 ![Transmission](output/figures/fig2_transmission.png)
 
-**5. Inside families, transmission is stable; mothers matter most.** When both parents speak an Indigenous language, about 70% of children speak it, with no decline from 1990 to 2020 (close to the 73% reported by de la Fuente Stevens & Pelkonen, 2023). When only the mother speaks, about 32% do; when only the father speaks, about 11%.
+**5. Inside families, transmission is stable; mothers matter most.** When both parents speak an Indigenous language, about 70% of children speak it, with no decline from 1990 to 2020 (similar to the roughly 73% that de la Fuente Stevens and Pelkonen report in a summary of their study of Mexican census data). When only the mother speaks, about 32% do; when only the father speaks, about 11%.
 
-**6. Agricultural areas add Spanish rather than lose the language.** Contrary to my hypothesis (H4), the speaker-share decline is *smaller* in agricultural municipalities, but the monolingual share falls faster there: development in farming areas looks more like additive bilingualism.
+**6. Agricultural areas add Spanish rather than lose the language.** Among units with 5%+ speakers, and contrary to my hypothesis (H4), the speaker-share decline is *smaller* where agriculture dominated employment in 2000, but the monolingual share falls faster there: development in farming areas looks more like additive bilingualism.
 
 ![Change 2000–2020](output/figures/fig3_change_scatter.png)
 
@@ -55,7 +55,7 @@ $$Y_{mt} = \beta \, \text{Assets}_{mt} + \alpha_m + \gamma_t + \varepsilon_{mt}$
 - **Municipality fixed effects** $\alpha_m$ compare each place with itself, removing fixed differences such as geography, remoteness and history.
 - **Year fixed effects** $\gamma_t$ remove nationwide changes.
 - Weighted by population aged 5+; standard errors clustered by municipal unit.
-- **Robustness checks:** unweighted estimates, state-by-year fixed effects (−1.87 pp), a 2000–2020 long difference with state fixed effects (−2.19 pp), including 2005, state-level clustering, and each index component separately.
+- **Robustness (units with 5%+ speakers):** the population-weighted estimate is small and imprecise (−0.32 pp), but it is negative and significant when unweighted (−0.66), when comparing only within the same state and year (−1.87), and in a 2000–2020 long difference with state fixed effects (−2.19). Of the index components, refrigerators (−0.91) and washing machines (−0.49) drive the result; non-dirt floors, which were also expanded by public programs, do not.
 
 Full research design: [`docs/04_research_design.md`](docs/04_research_design.md) · Literature review: [`docs/01_literature_review.md`](docs/01_literature_review.md) · Regression tables: [`output/tables/`](output/tables/)
 
