@@ -1,0 +1,12 @@
+# Raw data: never commit (size, and the IPUMS license forbids redistribution)
+data/raw/
+data/processed/*_micro*
+*.dat
+*.dat.gz
+*.zip
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
